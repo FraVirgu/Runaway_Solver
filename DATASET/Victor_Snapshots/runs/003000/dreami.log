@@ -1,0 +1,175 @@
+/home/francesco-virgulti/Desktop/DREAM/build/iface/dreami: /home/francesco-virgulti/miniconda3/envs/fenics-env/lib/libcurl.so.4: no version information available (required by /lib/x86_64-linux-gnu/libhdf5_serial.so.103)
+
+ It's time to...
+
+ * * ________   _____  ______ ___* *  ___  ___       
+  * \\   __   \/ __  \/  ____//   \ //   \/   \      
+    //  / //  / /_// /  /__ // /\  \/  / / /  /   *  
+   //  / //  /      /   __/// /_/  /  / / /  /   * * 
+ _//  /_//  /  /\  \   /__//  __  /  / / /  /     *  
+ \\________/__/ \\__\_____//_///_/__//_//__/     *   
+               * *          * *      *         *     
+      * *       *       * *      * *             *   
+     * * *                                 ...baby...
+
+commit 22ffd9ba21c271d9262876eab2fee5e9322944dc
+[process] start
+[process] scalar grid
+[process] radial grid
+[process] hot-tail grid
+[process] grids rebuilt
+[process] runaway grid
+[process] runaway grid rebuilt
+[process] ADAS
+[process] NIST
+[process] AMJUEL
+[eqsys] start
+[eqsys] EquationSystem object
+[eqsys] eqn_terms
+[eqsys] timing
+[eqsys] initializer
+[eqsys] unknowns
+[eqsys] equations
+[eqsys] other quantity handler
+Inside ConstructEquationSystem before ProcessSystem 1
+Initializing 'n_i' from '../../output/output_002999.h5'...
+Initializing 'n_hot' from '../../output/output_002999.h5'...
+Initializing 'n_cold' from '../../output/output_002999.h5'...
+Initializing 'j_ohm' from '../../output/output_002999.h5'...
+Initializing 'j_hot' from '../../output/output_002999.h5'...
+Initializing 'j_re' from '../../output/output_002999.h5'...
+Initializing 'j_tot' from '../../output/output_002999.h5'...
+Initializing 'T_cold' from '../../output/output_002999.h5'...
+Initializing 'W_cold' from '../../output/output_002999.h5'...
+Initializing 'E_field' from '../../output/output_002999.h5'...
+Initializing 'psi_p' from '../../output/output_002999.h5'...
+Initializing 'psi_edge' from '../../output/output_002999.h5'...
+Initializing 'psi_wall' from '../../output/output_002999.h5'...
+Initializing 'I_p' from '../../output/output_002999.h5'...
+Initializing 'n_tot' from '../../output/output_002999.h5'...
+Initializing 'S_particle' from '../../output/output_002999.h5'...
+Inside EquationSystem,Process_System SKIP initializer->Execute(t0); => all the unknown to be computed are passed by input
+Inside ConstructEquationSystem after ProcessSystem 1
+[process] equation system
+LIST OF NON-TRIVIAL UNKNOWNS
+ID   NAME          # ELEMENTS   DESCRIPTION
+  0  f_hot             118800   (3D kinetic equation)
+  1  f_re               10800   (3D kinetic equation)
+
+LIST OF TRIVIAL UNKNOWNS
+ID   NAME           DESCRIPTION
+  2  n_i            (Fully prescribed)
+  3  n_hot          (integral(f_hot, p>7.000*pThermal))
+  4  n_cold         (Prescribed)
+  5  n_re           (dn_re/dt = [flux from f_hot])
+  6  j_ohm          (j_ohm = integral(v_par*f_hot) - j_hot + E*(sigma-sigma_num) [corrected])
+  7  j_hot          (integral(v_par*f_hot, p>7.000*pThermal))
+  8  j_re           (Moment of f_re)
+  9  j_tot          (j_tot = j_ohm + j_hot + j_re)
+ 10  T_cold         (Prescribed)
+ 11  W_cold         (W_cold = (3/2)*n_cold*T_cold)
+ 12  E_field        (Prescribed)
+ 13  psi_p          (psi_p = 0)
+ 14  psi_edge       (psi_edge = 0)
+ 15  psi_wall       (zero)
+ 16  I_p            (Ip = integral(j_tot))
+ 17  n_tot          (n_tot = sum_i Z_i n_i)
+ 18  S_particle     (S_particle = 0)
+
+[process] output
+Beginning time advance...
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 2
+iter_0:time 0.766869 s
+[1;32m1[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+iter_1:time 0.570322 s
+[1;32m2[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m3[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m4[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m5[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m6[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m7[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m8[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m9[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m10[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m11[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m12[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m13[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m14[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m15[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m16[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m17[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m18[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m19[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m20[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m21[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m22[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m23[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m24[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m25[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m26[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m27[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m28[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m29[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m30[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m31[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m32[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m33[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m34[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m35[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m36[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m37[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m38[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m39[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m40[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m41[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m42[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m43[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m44[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m45[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m46[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m47[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m48[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m49[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m50[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m51[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m52[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m53[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m54[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m55[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m56[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m57[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m58[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m59[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m60[0m... 
+  Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m61[0m...   Linear dream_rbj_ solve converged due to CONVERGED_RTOL iterations 1
+[1;32m62[0m... 
+Solved equation system in 38 seconds, 785 milliseconds, 848 microseconds.
+[Timing for Solver linear]
+  Rebuild coefficients:  1.91%
+  Construct matrix:      6.55%
+  Invert matrix:         91.21%
+  Other work:            0.33%
+  Total invert time:    35.3285 s
+[Timing for Solver rebuild]
+  Rebuild coll. handler:  2.88%
+  Rebuild RunawayFluid:   0.00%
+  Rebuild SPIHandler:     0.00%
+  Rebuild terms:          97.12%
+  Other work:             0.01%
+[Timing for RunawayFluid]
+  e-e Coulomb logarithm:              0.00%
+  e-i Coulomb logarithm:              0.00%
+  Slowing-down frequency:             0.00%
+  Pitch scattering frequency:         0.00%
+  Derived quantities:                 0.00%
+  Effective critical electric field:  0.95%
+  Critical momentum:                  0.03%
+  Runaway growthrates:                0.05%
+  Other work:                         98.96%
+Saved output file to 'output.h5'.

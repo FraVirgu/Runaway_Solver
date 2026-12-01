@@ -12,6 +12,20 @@
 %   v5_2919957_L4/compare_solvers_nr1_L4.txt; parallel scaling (the job after
 %   it) in v5_2919957_L4/scaling_nr1_L4.csv, figure from
 %   plot_scaling_nr1.py ... --ref compare_solvers_nr1_L4.txt.
+%   Nr = 44, toroidal + radial transport, L2, serial (27 Nov 2026): jobs
+%   2922194 (CQ 10/20 ms, with the failed LU) and 2922787 (the other 7), in
+%   v5_2922787_nr44/compare_solvers_nr44_L2.txt.
+%   Nr = 44, radius-parallel scaling on 1-44 ranks (30 Nov 2026): job 2922788,
+%   all 216 runs, in v5_2922788_nr44/scaling_nr44_L2.csv; figure and table
+%   from v5_2922788_nr44/plot_scaling_nr44.py.
+%   Nr = 44, MIRadialBJ on 1, 2, 4 nodes x 44 ranks (30 Nov 2026,
+%   run_strong_scaling_radius_nodes_snapshots.sh): jobs 2950370, 2950371,
+%   2950373 (2950372, 3 nodes, hung: no data), in
+%   v5_2950370_nodes/scaling_nodes_nr44_L2.csv; figure and table from
+%   v5_2950370_nodes/plot_scaling_nodes.py.
+%   Memory / time breakdown and speed-up of the full dreami run, one snapshot
+%   (CQ 10 ms), L1, Nr = 44: job 2900942 (the v4 memory runs), figure and
+%   table from v5_2900942_memory/plot_memory_single.py.
 % Include with \input{update_frames_v5} (update_2026-11-26.tex).
 
 % ---------------------------------------------------------------------
@@ -308,5 +322,179 @@
               system; at L4, 64 ranks, AMG/Euclid + GMRES reports convergence with true residual $10^{-2}$
               (here counted as a failure; the AMG V-cycle variants often stop at $10^{-6}$--$10^{-5}$)
         \item next: repeat the 1--64 rank scan with \texttt{-scale none} at L2 and L4
+    \end{itemize}
+\end{frame}
+
+% =====================================================================
+% Many radii: Nr = 44, toroidal geometry + radial transport
+% =====================================================================
+\begin{frame}{44 radii, toroidal + radial transport: results (serial, L2)}
+    \footnotesize
+    $N_r = 44$, L2: $N = 6.69$\,M unknowns, $4.3\times10^{7}$ nonzeros; analytic toroidal geometry
+    (trapped-particle boundary condition), radial transport $\delta B/B = 10^{-4}$ + $A_r = 10\,E$;
+    same snapshots, $\Delta t$ and stopping test as before; one core
+    \begin{center}
+    \resizebox{\linewidth}{!}{%
+    \begin{tabular}{l|rr|rr|rr|rr|rr}
+        \hline
+        & \multicolumn{2}{c|}{\textbf{BJ(r) + [GMRES+AMG/Eu(1)]}} & \multicolumn{2}{c|}{ILU(0) + GMRES}
+        & \multicolumn{2}{c|}{BJ(r) + ILU(0)} & \multicolumn{2}{c|}{AMG + GMRES} & \multicolumn{2}{c}{BJ(r) + AMG} \\
+        & \multicolumn{2}{c|}{\textbf{+ FGMRES (MIRadialBJ)}} & \multicolumn{2}{c|}{(global)}
+        & \multicolumn{2}{c|}{+ GMRES} & \multicolumn{2}{c|}{(global)} & \multicolumn{2}{c}{+ GMRES} \\
+        snapshot & its (inner) & time [s] & its & time [s] & its & time [s] & its & time [s] & its & time [s] \\
+        \hline
+        injection start & 3 (33) & 16.9 & 20  & \textbf{5.0}  & 20  & \textbf{5.0} & 27  & 16.6  & 38  & 22.8 \\
+        injection end   & 3 (12) & \textbf{12.3} & 114 & 36.0 & 111 & 35.7 & \multicolumn{2}{c|}{breakdown} & 179 & 117.9 \\
+        CQ 5\,ms        & 3 (12) & \textbf{12.3} & 133 & 40.7 & 133 & 40.7 & 182 & 121.7 & 470 & 307.1 \\
+        CQ 10\,ms       & 3 (10) & \textbf{12.2} & 136 & 42.0 & 133 & 41.2 & 217 & 147.9 & \multicolumn{2}{c}{breakdown} \\
+        CQ 20\,ms       & 3 (10) & \textbf{12.4} & 136 & 41.5 & 135 & 41.6 & 267 & 178.9 & 182 & 119.1 \\
+        CQ 29\,ms       & 3 (11) & \textbf{12.4} & 134 & 40.9 & 134 & 41.6 & 166 & 110.9 & \multicolumn{2}{c}{1000 its, $10^{-4}$} \\
+        CQ 40\,ms       & 3 (12) & \textbf{12.2} & 136 & 41.6 & 136 & 42.1 & 569 & 381.0 & \multicolumn{2}{c}{breakdown} \\
+        CQ 49\,ms       & 3 (10) & \textbf{11.7} & 212 & 68.1 & 172 & 54.1 & \multicolumn{2}{c|}{breakdown} & \multicolumn{2}{c}{breakdown} \\
+        CQ end          & 2 (7)  & \textbf{10.3} & 216 & 68.5 & 146 & 44.5 & \multicolumn{2}{c|}{breakdown} & 545 & 354.5 \\
+        \hline
+        converged       & \multicolumn{2}{c|}{\textbf{9 / 9}} & \multicolumn{2}{c|}{9 / 9} & \multicolumn{2}{c|}{9 / 9}
+                        & \multicolumn{2}{c|}{6 / 9} & \multicolumn{2}{c}{5 / 9} \\
+        \hline
+    \end{tabular}}
+    \end{center}
+    \vspace{-0.3em}
+    {\scriptsize inner = inner GMRES iterations on the worst radius. Converged runs: true residual $\leq 6\times10^{-10}$,
+    error $\leq 3\times10^{-9}$ (reference: \texttt{dreami}'s MIRadialBJ solution).
+    LU (PETSc, tried on CQ 10 and 20\,ms): factorization fails after $\approx 450$\,s.}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{44 radii, toroidal + radial transport: conclusions}
+    \small
+    \begin{itemize}
+        \item \textbf{MIRadialBJ is the robust choice}: the only solver with a constant iteration count
+              (2--3 outer, $\leq 12$ inner per radius on the CQ) and no failure; \textbf{fastest on 8 of 9 snapshots},
+              $\approx 3.4\times$ faster than ILU(0) + GMRES and 10--30$\times$ faster than AMG + GMRES
+        \item exception: injection start ($T \approx 3.4$\,keV), where ILU(0) needs only 20 iterations (5\,s vs 17\,s)
+        \item \textbf{the radial coupling is what makes the problem hard}: compared with one radius at L2,
+              ILU(0) goes from 11--19 to 111--216 iterations on the CQ, AMG + GMRES from 10--11 iterations to
+              breakdowns on 3 of 9 snapshots
+        \item \textbf{one AMG V-cycle per block with the default smoother is not enough}: BJ(r) + AMG + GMRES
+              fails on 4 of 9 (with the Euclid smoother it converges on 9 of 9, see the parallel results)
+        \item LU: not usable at this size without MUMPS
+        \item the ``ILU(0) + GMRES is fastest'' result of the one-radius tests \textbf{does not carry over}
+              to the real problem with radial transport
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{44 radii, parallel over the radius: speed-up (L2)}
+    \footnotesize
+    Same 9 systems ($6.69$\,M unknowns), block Jacobi over the radius, \textbf{whole radii per rank}:
+    $n = 1, 2, 4, 11, 22, 44$ (1 exclusive node), Euclid ILU(1) smoother, 2 repeats
+    \begin{center}
+        \includegraphics[width=0.92\linewidth]{v5_2922788_nr44/scaling_nr44_L2}
+    \end{center}
+    \vspace{-0.8em}
+    \begin{itemize}
+        \item \textbf{MIRadialBJ: 11.8\,s on 1 rank $\to$ 0.53\,s on 44 ranks, $22\times$}
+              (21--23$\times$ over the 9 snapshots)
+        \item time = setup + solve, best of 2 repeats; speed-up $T(1)/T(n)$ of the same solver, per snapshot, then median
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{44 radii, parallel over the radius: results (L2)}
+    \footnotesize
+    \begin{center}
+    \resizebox{0.94\linewidth}{!}{%
+    \begin{tabular}{l|rrrrrr|r}
+        \hline
+        median over the 9 snapshots, time [s] & 1 & 2 & 4 & 11 & 22 & 44 & its (outer) \\
+        \hline
+        \textbf{MIRadialBJ} (Euclid), total & 11.81 & 6.08 & 3.14 & 1.23 & 0.78 & \textbf{0.53} & 3--4 \\
+        \quad setup / solve & 7.13 / 4.61 & 3.60 / 2.39 & 1.86 / 1.29 & 0.70 / 0.54 & 0.38 / 0.40 & 0.20 / 0.33 & \\
+        \quad speed-up (efficiency) & 1 & 1.95 (98\%) & 3.76 (94\%) & 9.5 (87\%) & 15.1 (69\%) & \textbf{22.1 (50\%)} & \\
+        \hline
+        BJ(r) + AMG/Euclid(1) + GMRES, total & 15.12 & 7.58 & 3.93 & 1.65 & 1.13 & 0.82 & 6--116 \\
+        \quad min--max over the snapshots & 9.6--63.3 & 4.8--31.6 & 2.6--16.8 & 1.0--8.7 & 0.6--7.0 & 0.4--5.6 & \\
+        \hline
+        either solver, default smoother & \multicolumn{6}{c|}{fails in every run (0 of 108 for each solver)} & -- \\
+        \hline
+    \end{tabular}}
+    \end{center}
+    \vspace{-0.5em}
+    \begin{itemize}
+        \item \textbf{the outer iterations barely change with the number of ranks} (largest change: V-cycle, CQ 20\,ms,
+              23 $\to$ 17), since every rank has whole radii; both Euclid solvers converge on 9 of 9 (true residual $\leq 10^{-8}$)
+        \item \textbf{$\geq 87\%$ efficiency up to 11 ranks, 50\% at 44}. The setup keeps scaling ($34\times$ at 44 ranks);
+              \textbf{the solve limits it} ($14\times$), although the inner iterations of the busiest rank drop
+              from 360--425 to 9--12: each iteration costs more (likely memory bandwidth, see the multi-node results)
+        \item \textbf{one V-cycle per block} (Euclid) is $\approx 1.5\times$ slower at 44 ranks (median), and $10\times$
+              slower on CQ 29\,ms and injection end (106--116 its); it is faster only on injection start (0.40 vs 0.53\,s)
+        \item \textbf{default smoother}: fails on 1 to 44 ranks, so splitting a radius is not the cause. The serial
+              test, without \texttt{-scale diag}, converges on 5 of 9 (BJ(r) + AMG): repeat with \texttt{-scale none}
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{44 radii, several nodes: MIRadialBJ speed-up (L2)}
+    \footnotesize
+    Same 9 systems, \textbf{44 MPI ranks per node} (1 thread each, 5 cores reserved per rank), 2 repeats;
+    beyond 1 node every radius is \textbf{split over 2 or 4 ranks} (parallel AMG/Euclid inside the radius)
+    \begin{center}
+        \includegraphics[width=0.92\linewidth]{v5_2950370_nodes/scaling_nodes_nr44_L2}
+    \end{center}
+    \vspace{-0.8em}
+    \begin{itemize}
+        \item \textbf{0.345\,s on 1 node $\to$ 0.179\,s on 4 nodes: $1.9\times$} (1.8--2.2$\times$ over the 9 snapshots)
+        \item time = setup + solve, best of 2 repeats; speed-up over 1 node per snapshot, then median
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{44 radii, several nodes: results (L2)}
+    \footnotesize
+    \begin{center}
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{l|rrrr}
+        \hline
+        MIRadialBJ, median of 9 snapshots & 1 node & 2 nodes & 3 nodes & 4 nodes \\
+        \hline
+        MPI ranks (ranks per radius) & 44 (1) & 88 (2) & 132 (3) & 176 (4) \\
+        total [s]                    & 0.345 & 0.262 & -- & \textbf{0.179} \\
+        \quad setup / solve [s]      & 0.185 / 0.161 & 0.132 / 0.132 & -- & 0.107 / 0.073 \\
+        speed-up (efficiency)        & 1 & 1.30 (65\%) & -- & \textbf{1.92 (48\%)} \\
+        outer iterations             & 3--4 & 3--4 & -- & 3--4 \\
+        \hline
+    \end{tabular}
+    \end{center}
+    \vspace{-0.3em}
+    \begin{itemize}
+        \item all 54 runs on 1, 2 and 4 nodes converge (true residual $\leq 5\times10^{-11}$): splitting the radii
+              \textbf{does not change the outer iterations}
+        \item more nodes help, but with low efficiency: at 4 nodes the setup is $1.7\times$ faster, the solve $2.2\times$
+        \item \textbf{the rank placement seems to matter}: with 44 ranks on 1 node, 0.345\,s here vs 0.53\,s in the
+              1--44 rank scan, with the same outer iterations. The solve halves (0.33 $\to$ 0.16\,s), the setup barely changes
+              (0.20 $\to$ 0.185\,s). Here each rank reserves 5 cores, there only 1: consistent with a
+              \textbf{memory-bandwidth} limit (different jobs and scripts, not a controlled test)
+        \item \textbf{3 nodes: no data}. The job hung in its first run, before MIRadialBJ, until the time limit;
+              cause unknown. A small local test (L1, 4 radii) with 3 ranks per radius runs normally
+    \end{itemize}
+\end{frame}
+
+% =====================================================================
+% Full dreami run: memory and time on one snapshot (L1)
+% =====================================================================
+\begin{frame}{Full \texttt{dreami} run, one snapshot: memory, time, speed-up (L1)}
+    \footnotesize
+    CQ 10\,ms, toroidal, $N_r = 44$, \textbf{L1, not L2} (1.67\,M unknowns), 1 time step, MIRadialBJ;
+    1--44 ranks on 1 node, 88 on 2, 176 on 4; one run each
+    \begin{center}
+        \includegraphics[width=0.88\linewidth]{v5_2900942_memory/CQ_t10ms_nr44}
+    \end{center}
+    \vspace{-1.0em}
+    \begin{itemize}
+        \item \textbf{memory}: 6.7\,GB $\to$ 2.9\,GB per rank. The linear solve shrinks (3.05\,GB $\to$ 0.05\,GB), but the
+              \textbf{grids (2.0\,GB) and the equation system (0.54\,GB) do not}: $\approx 87\%$ at 176 ranks
+        \item \textbf{time}: linear solves 30.3\,s $\to$ 1.16\,s at 88 ranks ($26\times$), but the whole run gains only
+              $4.2\times$ (best, 22 ranks): setup and output (6--8\,s) do not scale
+        \item \textbf{176 ranks}: the 6.6\,s in the solves is an outlier (1.7--2.1\,s on CQ 5, 20, 40\,ms); cause unknown
     \end{itemize}
 \end{frame}

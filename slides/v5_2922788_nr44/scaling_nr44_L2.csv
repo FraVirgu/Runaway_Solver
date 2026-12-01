@@ -1,0 +1,433 @@
+system,nprocs,smoother,repeat,exit_code,wall_s,scale,method,its,status,setup_s,solve_s,res,err
+sys_toroidal_CQ_t10ms_nr44_L2,1,default,1,0,98.069396156,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.925,65.989,3.25e+00,9.93e-01
+sys_toroidal_CQ_t10ms_nr44_L2,1,default,1,0,98.069396156,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.852,27.814,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,1,default,2,0,98.055063889,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.907,66.098,3.25e+00,9.93e-01
+sys_toroidal_CQ_t10ms_nr44_L2,1,default,2,0,98.055063889,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.851,27.848,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,1,euclid,1,0,28.510359586,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,7.417,6.689,3.63e-10,7.57e-11
+sys_toroidal_CQ_t10ms_nr44_L2,1,euclid,1,0,28.510359586,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.245,4.662,3.95e-11,0.00e+00
+sys_toroidal_CQ_t10ms_nr44_L2,1,euclid,2,0,28.647215023,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,7.466,6.731,3.63e-10,7.57e-11
+sys_toroidal_CQ_t10ms_nr44_L2,1,euclid,2,0,28.647215023,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.292,4.655,3.95e-11,0.00e+00
+sys_toroidal_CQ_t10ms_nr44_L2,2,default,1,0,58.394052494,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.460,33.294,6.90e+00,9.68e-01
+sys_toroidal_CQ_t10ms_nr44_L2,2,default,1,0,58.394052494,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.454,20.600,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,2,default,2,0,58.456658967,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.462,33.359,6.90e+00,9.68e-01
+sys_toroidal_CQ_t10ms_nr44_L2,2,default,2,0,58.456658967,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.469,20.623,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,2,euclid,1,0,17.093670348,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,3.802,3.485,3.21e-10,7.65e-11
+sys_toroidal_CQ_t10ms_nr44_L2,2,euclid,1,0,17.093670348,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.741,2.432,3.96e-11,3.80e-13
+sys_toroidal_CQ_t10ms_nr44_L2,2,euclid,2,0,16.984817539,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,3.819,3.483,3.21e-10,7.65e-11
+sys_toroidal_CQ_t10ms_nr44_L2,2,euclid,2,0,16.984817539,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.726,2.394,3.96e-11,3.80e-13
+sys_toroidal_CQ_t10ms_nr44_L2,4,default,1,0,30.342380043,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.245,17.462,8.39e+00,9.86e-01
+sys_toroidal_CQ_t10ms_nr44_L2,4,default,1,0,30.342380043,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.256,9.025,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,4,default,2,0,30.360267888,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.245,17.471,8.39e+00,9.86e-01
+sys_toroidal_CQ_t10ms_nr44_L2,4,default,2,0,30.360267888,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.257,9.059,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,4,euclid,1,0,10.403126738,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,1.952,1.871,3.28e-10,7.80e-11
+sys_toroidal_CQ_t10ms_nr44_L2,4,euclid,1,0,10.403126738,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.879,1.286,4.30e-11,5.89e-13
+sys_toroidal_CQ_t10ms_nr44_L2,4,euclid,2,0,10.485584356,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,1.976,1.869,3.28e-10,7.80e-11
+sys_toroidal_CQ_t10ms_nr44_L2,4,euclid,2,0,10.485584356,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.914,1.281,4.30e-11,5.89e-13
+sys_toroidal_CQ_t10ms_nr44_L2,11,default,1,0,18.607881564,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.107,8.645,1.79e+00,9.94e-01
+sys_toroidal_CQ_t10ms_nr44_L2,11,default,1,0,18.607881564,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.111,6.753,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,11,default,2,0,18.559300916,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.109,8.632,1.79e+00,9.94e-01
+sys_toroidal_CQ_t10ms_nr44_L2,11,default,2,0,18.559300916,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.110,6.728,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,11,euclid,1,0,5.849354319,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.734,0.863,3.38e-10,7.74e-11
+sys_toroidal_CQ_t10ms_nr44_L2,11,euclid,1,0,5.849354319,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.713,0.541,4.28e-11,5.75e-13
+sys_toroidal_CQ_t10ms_nr44_L2,11,euclid,2,0,5.854575848,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.739,0.857,3.38e-10,7.74e-11
+sys_toroidal_CQ_t10ms_nr44_L2,11,euclid,2,0,5.854575848,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.714,0.538,4.28e-11,5.75e-13
+sys_toroidal_CQ_t10ms_nr44_L2,22,default,1,0,13.783532492,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.072,5.913,7.18e+00,9.76e-01
+sys_toroidal_CQ_t10ms_nr44_L2,22,default,1,0,13.783532492,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.078,4.656,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,22,default,2,0,13.794641935,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.073,5.904,7.18e+00,9.76e-01
+sys_toroidal_CQ_t10ms_nr44_L2,22,default,2,0,13.794641935,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.080,4.658,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,22,euclid,1,0,4.858501223,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.384,0.661,3.08e-10,7.55e-11
+sys_toroidal_CQ_t10ms_nr44_L2,22,euclid,1,0,4.858501223,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.379,0.396,4.09e-11,4.27e-13
+sys_toroidal_CQ_t10ms_nr44_L2,22,euclid,2,0,4.897778534,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.382,0.665,3.08e-10,7.55e-11
+sys_toroidal_CQ_t10ms_nr44_L2,22,euclid,2,0,4.897778534,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.381,0.399,4.09e-11,4.27e-13
+sys_toroidal_CQ_t10ms_nr44_L2,44,default,1,0,11.666926019,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.049,4.255,1.05e+01,9.65e-01
+sys_toroidal_CQ_t10ms_nr44_L2,44,default,1,0,11.666926019,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.055,3.542,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,44,default,2,0,11.677564155,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.049,4.230,1.05e+01,9.65e-01
+sys_toroidal_CQ_t10ms_nr44_L2,44,default,2,0,11.677564155,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.055,3.584,-nan,inf
+sys_toroidal_CQ_t10ms_nr44_L2,44,euclid,1,0,4.892575207,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.211,0.542,3.42e-10,7.50e-11
+sys_toroidal_CQ_t10ms_nr44_L2,44,euclid,1,0,4.892575207,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.211,0.319,3.96e-11,4.63e-13
+sys_toroidal_CQ_t10ms_nr44_L2,44,euclid,2,0,4.973714401,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",16,converged,0.213,0.542,3.42e-10,7.50e-11
+sys_toroidal_CQ_t10ms_nr44_L2,44,euclid,2,0,4.973714401,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.211,0.319,3.96e-11,4.63e-13
+sys_toroidal_CQ_t20ms_nr44_L2,1,default,1,0,88.991847455,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.921,66.080,1.07e+01,8.06e-01
+sys_toroidal_CQ_t20ms_nr44_L2,1,default,1,0,88.991847455,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.853,18.693,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,1,default,2,0,88.753471812,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.910,66.008,1.07e+01,8.06e-01
+sys_toroidal_CQ_t20ms_nr44_L2,1,default,2,0,88.753471812,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.851,18.645,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,1,euclid,1,0,31.466343346,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",23,converged,7.399,9.684,6.71e-09,2.98e-10
+sys_toroidal_CQ_t20ms_nr44_L2,1,euclid,1,0,31.466343346,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.252,4.645,3.82e-11,0.00e+00
+sys_toroidal_CQ_t20ms_nr44_L2,1,euclid,2,0,31.351958218,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",23,converged,7.401,9.649,6.71e-09,2.98e-10
+sys_toroidal_CQ_t20ms_nr44_L2,1,euclid,2,0,31.351958218,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.207,4.605,3.82e-11,0.00e+00
+sys_toroidal_CQ_t20ms_nr44_L2,2,default,1,0,56.819350129,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.475,33.473,1.07e+01,8.07e-01
+sys_toroidal_CQ_t20ms_nr44_L2,2,default,1,0,56.819350129,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.453,18.956,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,2,default,2,0,56.863520419,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.479,33.413,1.07e+01,8.07e-01
+sys_toroidal_CQ_t20ms_nr44_L2,2,default,2,0,56.863520419,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.457,19.040,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,2,euclid,1,0,17.136097226,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,3.789,3.675,6.35e-09,1.17e-10
+sys_toroidal_CQ_t20ms_nr44_L2,2,euclid,1,0,17.136097226,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.687,2.419,3.85e-11,3.98e-13
+sys_toroidal_CQ_t20ms_nr44_L2,2,euclid,2,0,17.220787294,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,3.775,3.709,6.35e-09,1.17e-10
+sys_toroidal_CQ_t20ms_nr44_L2,2,euclid,2,0,17.220787294,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.706,2.428,3.85e-11,3.98e-13
+sys_toroidal_CQ_t20ms_nr44_L2,4,default,1,0,33.004041391,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.247,17.592,9.39e+00,8.56e-01
+sys_toroidal_CQ_t20ms_nr44_L2,4,default,1,0,33.004041391,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.265,11.568,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,4,default,2,0,32.922574916,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.246,17.467,9.39e+00,8.56e-01
+sys_toroidal_CQ_t20ms_nr44_L2,4,default,2,0,32.922574916,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.253,11.530,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,4,euclid,1,0,10.576082121,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,1.918,2.014,7.16e-09,9.04e-11
+sys_toroidal_CQ_t20ms_nr44_L2,4,euclid,1,0,10.576082121,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.912,1.289,3.85e-11,4.58e-13
+sys_toroidal_CQ_t20ms_nr44_L2,4,euclid,2,0,10.527094563,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,1.947,1.987,7.16e-09,9.04e-11
+sys_toroidal_CQ_t20ms_nr44_L2,4,euclid,2,0,10.527094563,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.892,1.292,3.85e-11,4.58e-13
+sys_toroidal_CQ_t20ms_nr44_L2,11,default,1,0,17.564867051,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.107,8.647,6.01e+00,9.25e-01
+sys_toroidal_CQ_t20ms_nr44_L2,11,default,1,0,17.564867051,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.112,5.455,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,11,default,2,0,17.312662395,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.104,8.650,6.01e+00,9.25e-01
+sys_toroidal_CQ_t20ms_nr44_L2,11,default,2,0,17.312662395,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.112,5.449,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,11,euclid,1,0,5.917088463,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.731,0.940,6.99e-09,8.77e-11
+sys_toroidal_CQ_t20ms_nr44_L2,11,euclid,1,0,5.917088463,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.706,0.545,3.92e-11,5.23e-13
+sys_toroidal_CQ_t20ms_nr44_L2,11,euclid,2,0,5.943135070,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.719,0.919,6.99e-09,8.77e-11
+sys_toroidal_CQ_t20ms_nr44_L2,11,euclid,2,0,5.943135070,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.711,0.547,3.92e-11,5.23e-13
+sys_toroidal_CQ_t20ms_nr44_L2,22,default,1,0,13.916932244,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.072,5.900,3.71e+00,9.30e-01
+sys_toroidal_CQ_t20ms_nr44_L2,22,default,1,0,13.916932244,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.078,4.768,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,22,default,2,0,13.863598116,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.072,5.909,3.71e+00,9.30e-01
+sys_toroidal_CQ_t20ms_nr44_L2,22,default,2,0,13.863598116,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.079,4.737,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,22,euclid,1,0,4.960717571,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.383,0.713,6.17e-09,5.45e-11
+sys_toroidal_CQ_t20ms_nr44_L2,22,euclid,1,0,4.960717571,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.378,0.404,3.84e-11,5.20e-13
+sys_toroidal_CQ_t20ms_nr44_L2,22,euclid,2,0,4.960205336,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.386,0.714,6.17e-09,5.45e-11
+sys_toroidal_CQ_t20ms_nr44_L2,22,euclid,2,0,4.960205336,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.380,0.411,3.84e-11,5.20e-13
+sys_toroidal_CQ_t20ms_nr44_L2,44,default,1,0,12.852606215,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.050,4.239,3.74e+00,9.32e-01
+sys_toroidal_CQ_t20ms_nr44_L2,44,default,1,0,12.852606215,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.054,4.820,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,44,default,2,0,12.771279587,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.051,4.237,3.74e+00,9.32e-01
+sys_toroidal_CQ_t20ms_nr44_L2,44,default,2,0,12.771279587,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.056,4.783,-nan,inf
+sys_toroidal_CQ_t20ms_nr44_L2,44,euclid,1,0,4.968177128,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.209,0.578,5.59e-09,8.36e-11
+sys_toroidal_CQ_t20ms_nr44_L2,44,euclid,1,0,4.968177128,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.215,0.343,3.89e-11,5.49e-13
+sys_toroidal_CQ_t20ms_nr44_L2,44,euclid,2,0,4.954630179,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",17,converged,0.215,0.582,5.59e-09,8.36e-11
+sys_toroidal_CQ_t20ms_nr44_L2,44,euclid,2,0,4.954630179,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.211,0.341,3.89e-11,5.49e-13
+sys_toroidal_CQ_t29ms_nr44_L2,1,default,1,0,683.567102210,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.922,654.636,3.38e+00,7.87e-01
+sys_toroidal_CQ_t29ms_nr44_L2,1,default,1,0,683.567102210,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,1.343,21.595,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,1,default,2,0,681.150486687,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.936,654.011,3.38e+00,7.87e-01
+sys_toroidal_CQ_t29ms_nr44_L2,1,default,2,0,681.150486687,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.888,21.512,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,1,euclid,1,0,75.746547135,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",108,converged,7.836,53.051,2.22e-10,7.95e-11
+sys_toroidal_CQ_t29ms_nr44_L2,1,euclid,1,0,75.746547135,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.384,4.609,3.63e-11,0.00e+00
+sys_toroidal_CQ_t29ms_nr44_L2,1,euclid,2,0,75.441950856,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",108,converged,7.496,53.407,2.22e-10,7.95e-11
+sys_toroidal_CQ_t29ms_nr44_L2,1,euclid,2,0,75.441950856,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.417,4.637,3.63e-11,0.00e+00
+sys_toroidal_CQ_t29ms_nr44_L2,2,default,1,0,348.553142798,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.455,330.475,3.41e+00,7.77e-01
+sys_toroidal_CQ_t29ms_nr44_L2,2,default,1,0,348.553142798,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.454,13.397,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,2,default,2,0,347.734126730,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.479,329.881,3.41e+00,7.77e-01
+sys_toroidal_CQ_t29ms_nr44_L2,2,default,2,0,347.734126730,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.459,13.407,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,2,euclid,1,0,40.885117535,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",108,converged,3.879,27.261,2.16e-10,7.78e-11
+sys_toroidal_CQ_t29ms_nr44_L2,2,euclid,1,0,40.885117535,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.734,2.415,3.71e-11,1.83e-14
+sys_toroidal_CQ_t29ms_nr44_L2,2,euclid,2,0,41.377221823,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",108,converged,4.027,27.434,2.16e-10,7.78e-11
+sys_toroidal_CQ_t29ms_nr44_L2,2,euclid,2,0,41.377221823,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.917,2.474,3.71e-11,1.83e-14
+sys_toroidal_CQ_t29ms_nr44_L2,4,default,1,0,183.837758045,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.244,173.339,3.42e+00,7.76e-01
+sys_toroidal_CQ_t29ms_nr44_L2,4,default,1,0,183.837758045,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.254,6.651,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,4,default,2,0,183.821405426,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.250,173.193,3.42e+00,7.76e-01
+sys_toroidal_CQ_t29ms_nr44_L2,4,default,2,0,183.821405426,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.255,6.663,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,4,euclid,1,0,23.205135033,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,1.961,14.606,1.21e-10,3.72e-11
+sys_toroidal_CQ_t29ms_nr44_L2,4,euclid,1,0,23.205135033,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.931,1.297,3.80e-11,3.48e-13
+sys_toroidal_CQ_t29ms_nr44_L2,4,euclid,2,0,23.053117077,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,1.948,14.515,1.21e-10,3.72e-11
+sys_toroidal_CQ_t29ms_nr44_L2,4,euclid,2,0,23.053117077,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.903,1.290,3.80e-11,3.48e-13
+sys_toroidal_CQ_t29ms_nr44_L2,11,default,1,0,96.303809651,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.106,85.180,3.42e+00,7.76e-01
+sys_toroidal_CQ_t29ms_nr44_L2,11,default,1,0,96.303809651,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.110,7.921,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,11,default,2,0,96.550686352,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.107,85.339,3.42e+00,7.76e-01
+sys_toroidal_CQ_t29ms_nr44_L2,11,default,2,0,96.550686352,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.110,7.976,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,11,euclid,1,0,12.935883025,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,0.742,7.861,3.56e-10,7.30e-11
+sys_toroidal_CQ_t29ms_nr44_L2,11,euclid,1,0,12.935883025,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.721,0.579,3.62e-11,4.19e-13
+sys_toroidal_CQ_t29ms_nr44_L2,11,euclid,2,0,13.038169779,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,0.743,7.934,3.56e-10,7.30e-11
+sys_toroidal_CQ_t29ms_nr44_L2,11,euclid,2,0,13.038169779,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.729,0.586,3.62e-11,4.19e-13
+sys_toroidal_CQ_t29ms_nr44_L2,22,default,1,0,67.850361835,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.072,58.420,3.41e+00,7.75e-01
+sys_toroidal_CQ_t29ms_nr44_L2,22,default,1,0,67.850361835,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.079,6.175,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,22,default,2,0,68.052777924,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.072,58.644,3.41e+00,7.75e-01
+sys_toroidal_CQ_t29ms_nr44_L2,22,default,2,0,68.052777924,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.079,6.203,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,22,euclid,1,0,10.724743895,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,0.390,6.450,3.32e-10,6.97e-11
+sys_toroidal_CQ_t29ms_nr44_L2,22,euclid,1,0,10.724743895,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.380,0.420,3.60e-11,4.36e-13
+sys_toroidal_CQ_t29ms_nr44_L2,22,euclid,2,0,10.779134920,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",107,converged,0.401,6.498,3.32e-10,6.97e-11
+sys_toroidal_CQ_t29ms_nr44_L2,22,euclid,2,0,10.779134920,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.387,0.415,3.60e-11,4.36e-13
+sys_toroidal_CQ_t29ms_nr44_L2,44,default,1,0,50.318994723,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.049,41.827,3.43e+00,7.77e-01
+sys_toroidal_CQ_t29ms_nr44_L2,44,default,1,0,50.318994723,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.056,4.623,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,44,default,2,0,50.181643923,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.049,41.779,3.43e+00,7.77e-01
+sys_toroidal_CQ_t29ms_nr44_L2,44,default,2,0,50.181643923,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.055,4.632,-nan,inf
+sys_toroidal_CQ_t29ms_nr44_L2,44,euclid,1,0,9.637339964,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",106,converged,0.212,5.248,1.08e-10,4.36e-11
+sys_toroidal_CQ_t29ms_nr44_L2,44,euclid,1,0,9.637339964,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.213,0.344,3.72e-11,4.34e-13
+sys_toroidal_CQ_t29ms_nr44_L2,44,euclid,2,0,11.417510000,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",106,converged,0.216,5.241,1.08e-10,4.36e-11
+sys_toroidal_CQ_t29ms_nr44_L2,44,euclid,2,0,11.417510000,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.212,0.345,3.72e-11,4.34e-13
+sys_toroidal_CQ_t40ms_nr44_L2,1,default,1,0,721.854595359,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.934,654.969,1.67e+00,9.62e-01
+sys_toroidal_CQ_t40ms_nr44_L2,1,default,1,0,721.854595359,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,2.946,19.713,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,1,default,2,0,687.076665819,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.910,653.555,1.67e+00,9.62e-01
+sys_toroidal_CQ_t40ms_nr44_L2,1,default,2,0,687.076665819,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,1.637,19.645,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,1,euclid,1,0,33.110785411,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.521,8.230,2.90e-10,7.23e-11
+sys_toroidal_CQ_t40ms_nr44_L2,1,euclid,1,0,33.110785411,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.206,4.588,2.49e-11,0.00e+00
+sys_toroidal_CQ_t40ms_nr44_L2,1,euclid,2,0,29.276414390,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.278,7.844,2.90e-10,7.23e-11
+sys_toroidal_CQ_t40ms_nr44_L2,1,euclid,2,0,29.276414390,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.090,4.599,2.49e-11,0.00e+00
+sys_toroidal_CQ_t40ms_nr44_L2,2,default,1,0,345.086250643,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.439,327.970,1.68e+00,9.61e-01
+sys_toroidal_CQ_t40ms_nr44_L2,2,default,1,0,345.086250643,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.432,12.364,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,2,default,2,0,345.287985080,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.456,328.250,1.68e+00,9.61e-01
+sys_toroidal_CQ_t40ms_nr44_L2,2,default,2,0,345.287985080,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.440,12.466,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,2,euclid,1,0,17.569127037,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,3.701,4.155,2.95e-10,7.31e-11
+sys_toroidal_CQ_t40ms_nr44_L2,2,euclid,1,0,17.569127037,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.696,2.347,2.46e-11,6.39e-13
+sys_toroidal_CQ_t40ms_nr44_L2,2,euclid,2,0,17.247676263,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,3.683,4.080,2.95e-10,7.31e-11
+sys_toroidal_CQ_t40ms_nr44_L2,2,euclid,2,0,17.247676263,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.603,2.335,2.46e-11,6.39e-13
+sys_toroidal_CQ_t40ms_nr44_L2,4,default,1,0,182.003517271,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.235,171.374,1.66e+00,9.60e-01
+sys_toroidal_CQ_t40ms_nr44_L2,4,default,1,0,182.003517271,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.239,6.791,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,4,default,2,0,183.036409356,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.240,172.344,1.66e+00,9.60e-01
+sys_toroidal_CQ_t40ms_nr44_L2,4,default,2,0,183.036409356,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.240,6.852,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,4,euclid,1,0,10.943766675,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,1.992,2.200,2.97e-10,7.31e-11
+sys_toroidal_CQ_t40ms_nr44_L2,4,euclid,1,0,10.943766675,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,2.025,1.253,2.45e-11,7.69e-13
+sys_toroidal_CQ_t40ms_nr44_L2,4,euclid,2,0,10.652810836,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,1.870,2.201,2.97e-10,7.31e-11
+sys_toroidal_CQ_t40ms_nr44_L2,4,euclid,2,0,10.652810836,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.859,1.272,2.45e-11,7.69e-13
+sys_toroidal_CQ_t40ms_nr44_L2,11,default,1,0,91.608248894,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.100,84.841,1.67e+00,9.58e-01
+sys_toroidal_CQ_t40ms_nr44_L2,11,default,1,0,91.608248894,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.107,3.547,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,11,default,2,0,91.747331517,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.102,84.978,1.67e+00,9.58e-01
+sys_toroidal_CQ_t40ms_nr44_L2,11,default,2,0,91.747331517,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.106,3.548,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,11,euclid,1,0,5.968339051,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.714,1.004,3.01e-10,7.33e-11
+sys_toroidal_CQ_t40ms_nr44_L2,11,euclid,1,0,5.968339051,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.701,0.542,2.30e-11,7.40e-13
+sys_toroidal_CQ_t40ms_nr44_L2,11,euclid,2,0,5.942289989,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.702,1.014,3.01e-10,7.33e-11
+sys_toroidal_CQ_t40ms_nr44_L2,11,euclid,2,0,5.942289989,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.702,0.524,2.30e-11,7.40e-13
+sys_toroidal_CQ_t40ms_nr44_L2,22,default,1,0,64.819649441,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.071,58.182,1.67e+00,9.59e-01
+sys_toroidal_CQ_t40ms_nr44_L2,22,default,1,0,64.819649441,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.077,3.364,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,22,default,2,0,64.840855187,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.070,58.160,1.67e+00,9.59e-01
+sys_toroidal_CQ_t40ms_nr44_L2,22,default,2,0,64.840855187,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.077,3.373,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,22,euclid,1,0,4.997460920,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.371,0.792,2.93e-10,7.32e-11
+sys_toroidal_CQ_t40ms_nr44_L2,22,euclid,1,0,4.997460920,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.370,0.400,2.44e-11,6.02e-13
+sys_toroidal_CQ_t40ms_nr44_L2,22,euclid,2,0,4.993819912,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.373,0.794,2.93e-10,7.32e-11
+sys_toroidal_CQ_t40ms_nr44_L2,22,euclid,2,0,4.993819912,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.375,0.390,2.44e-11,6.02e-13
+sys_toroidal_CQ_t40ms_nr44_L2,44,default,1,0,48.614219694,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.048,41.425,1.67e+00,9.59e-01
+sys_toroidal_CQ_t40ms_nr44_L2,44,default,1,0,48.614219694,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.054,3.375,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,44,default,2,0,48.379217636,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.048,41.321,1.67e+00,9.59e-01
+sys_toroidal_CQ_t40ms_nr44_L2,44,default,2,0,48.379217636,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.054,3.315,-nan,inf
+sys_toroidal_CQ_t40ms_nr44_L2,44,euclid,1,0,4.983780957,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.204,0.641,2.91e-10,7.30e-11
+sys_toroidal_CQ_t40ms_nr44_L2,44,euclid,1,0,4.983780957,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.206,0.321,2.46e-11,5.41e-13
+sys_toroidal_CQ_t40ms_nr44_L2,44,euclid,2,0,5.171765008,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.205,0.640,2.91e-10,7.30e-11
+sys_toroidal_CQ_t40ms_nr44_L2,44,euclid,2,0,5.171765008,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.204,0.321,2.46e-11,5.41e-13
+sys_toroidal_CQ_t49ms_nr44_L2,1,default,1,0,545.624496790,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",800,DIVERGED,0.872,521.426,1.43e+00,9.81e-01
+sys_toroidal_CQ_t49ms_nr44_L2,1,default,1,0,545.624496790,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.822,20.035,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,1,default,2,0,545.056836681,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",800,DIVERGED,0.850,520.858,1.43e+00,9.81e-01
+sys_toroidal_CQ_t49ms_nr44_L2,1,default,2,0,545.056836681,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.823,20.137,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,1,euclid,1,0,29.354155362,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.271,7.751,3.78e-10,5.14e-11
+sys_toroidal_CQ_t49ms_nr44_L2,1,euclid,1,0,29.354155362,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.246,4.451,2.07e-11,0.00e+00
+sys_toroidal_CQ_t49ms_nr44_L2,1,euclid,2,0,28.834209611,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.211,7.695,3.78e-10,5.14e-11
+sys_toroidal_CQ_t49ms_nr44_L2,1,euclid,2,0,28.834209611,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.032,4.431,2.07e-11,0.00e+00
+sys_toroidal_CQ_t49ms_nr44_L2,2,default,1,0,341.856994141,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.444,327.888,1.36e+00,9.33e-01
+sys_toroidal_CQ_t49ms_nr44_L2,2,default,1,0,341.856994141,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.421,9.624,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,2,default,2,0,341.527198563,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.444,327.526,1.36e+00,9.33e-01
+sys_toroidal_CQ_t49ms_nr44_L2,2,default,2,0,341.527198563,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.421,9.629,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,2,euclid,1,0,17.599914867,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,3.661,3.971,3.88e-10,5.27e-11
+sys_toroidal_CQ_t49ms_nr44_L2,2,euclid,1,0,17.599914867,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.510,2.222,2.13e-11,8.26e-13
+sys_toroidal_CQ_t49ms_nr44_L2,2,euclid,2,0,16.911180589,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,3.625,3.960,3.88e-10,5.27e-11
+sys_toroidal_CQ_t49ms_nr44_L2,2,euclid,2,0,16.911180589,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.536,2.229,2.13e-11,8.26e-13
+sys_toroidal_CQ_t49ms_nr44_L2,4,default,1,0,183.326983024,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.226,171.517,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,4,default,1,0,183.326983024,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.232,8.003,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,4,default,2,0,183.528664858,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.227,171.668,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,4,default,2,0,183.528664858,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.234,8.022,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,4,euclid,1,0,10.351112422,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,1.827,2.097,4.91e-10,5.35e-11
+sys_toroidal_CQ_t49ms_nr44_L2,4,euclid,1,0,10.351112422,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.785,1.212,2.32e-11,8.33e-13
+sys_toroidal_CQ_t49ms_nr44_L2,4,euclid,2,0,10.369695930,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,1.822,2.108,4.91e-10,5.35e-11
+sys_toroidal_CQ_t49ms_nr44_L2,4,euclid,2,0,10.369695930,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.819,1.205,2.32e-11,8.33e-13
+sys_toroidal_CQ_t49ms_nr44_L2,11,default,1,0,92.733974528,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.095,84.457,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,11,default,1,0,92.733974528,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.103,5.068,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,11,default,2,0,92.456123344,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.095,84.222,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,11,default,2,0,92.456123344,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.103,5.046,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,11,euclid,1,0,5.901185785,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.683,0.971,5.51e-10,5.28e-11
+sys_toroidal_CQ_t49ms_nr44_L2,11,euclid,1,0,5.901185785,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.681,0.500,2.04e-11,9.86e-13
+sys_toroidal_CQ_t49ms_nr44_L2,11,euclid,2,0,12.704807764,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.686,0.984,5.51e-10,5.28e-11
+sys_toroidal_CQ_t49ms_nr44_L2,11,euclid,2,0,12.704807764,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.681,0.515,2.04e-11,9.86e-13
+sys_toroidal_CQ_t49ms_nr44_L2,22,default,1,0,65.612860617,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.067,57.684,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,22,default,1,0,65.612860617,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.074,4.682,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,22,default,2,0,65.572876860,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.067,57.614,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,22,default,2,0,65.572876860,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.074,4.707,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,22,euclid,1,0,4.938216782,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.365,0.773,4.61e-10,5.44e-11
+sys_toroidal_CQ_t49ms_nr44_L2,22,euclid,1,0,4.938216782,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.357,0.375,2.06e-11,1.05e-12
+sys_toroidal_CQ_t49ms_nr44_L2,22,euclid,2,0,4.919142225,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.362,0.770,4.61e-10,5.44e-11
+sys_toroidal_CQ_t49ms_nr44_L2,22,euclid,2,0,4.919142225,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.360,0.378,2.06e-11,1.05e-12
+sys_toroidal_CQ_t49ms_nr44_L2,44,default,1,0,47.917610890,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.047,40.797,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,44,default,1,0,47.917610890,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.052,3.295,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,44,default,2,0,47.905821255,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.046,40.822,1.36e+00,9.32e-01
+sys_toroidal_CQ_t49ms_nr44_L2,44,default,2,0,47.905821255,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.052,3.315,-nan,inf
+sys_toroidal_CQ_t49ms_nr44_L2,44,euclid,1,0,4.917963734,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.198,0.631,6.08e-10,5.77e-11
+sys_toroidal_CQ_t49ms_nr44_L2,44,euclid,1,0,4.917963734,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.202,0.303,2.00e-11,1.10e-12
+sys_toroidal_CQ_t49ms_nr44_L2,44,euclid,2,0,4.948650236,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,0.197,0.627,6.08e-10,5.77e-11
+sys_toroidal_CQ_t49ms_nr44_L2,44,euclid,2,0,4.948650236,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.206,0.303,2.00e-11,1.10e-12
+sys_toroidal_CQ_t5ms_nr44_L2,1,default,1,0,159.639175469,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.928,131.353,1.08e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,1,default,1,0,159.639175469,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.856,23.660,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,1,default,2,0,158.826163824,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.914,131.172,1.08e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,1,default,2,0,158.826163824,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.855,23.520,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,1,euclid,1,0,30.429358736,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,7.408,8.528,4.78e-10,6.56e-11
+sys_toroidal_CQ_t5ms_nr44_L2,1,euclid,1,0,30.429358736,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.285,4.722,4.07e-11,0.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,1,euclid,2,0,30.334473635,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,7.378,8.483,4.78e-10,6.56e-11
+sys_toroidal_CQ_t5ms_nr44_L2,1,euclid,2,0,30.334473635,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.210,4.696,4.07e-11,0.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,2,default,1,0,150.937860666,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",400,DIVERGED,0.482,132.238,2.68e+01,9.96e-01
+sys_toroidal_CQ_t5ms_nr44_L2,2,default,1,0,150.937860666,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.466,14.260,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,2,default,2,0,151.000178312,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",400,DIVERGED,0.485,132.315,2.68e+01,9.96e-01
+sys_toroidal_CQ_t5ms_nr44_L2,2,default,2,0,151.000178312,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.451,14.276,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,2,euclid,1,0,17.868750508,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,3.786,4.380,4.50e-10,6.54e-11
+sys_toroidal_CQ_t5ms_nr44_L2,2,euclid,1,0,17.868750508,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.667,2.458,4.06e-11,5.16e-13
+sys_toroidal_CQ_t5ms_nr44_L2,2,euclid,2,0,17.930289656,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,3.797,4.434,4.50e-10,6.54e-11
+sys_toroidal_CQ_t5ms_nr44_L2,2,euclid,2,0,17.930289656,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.668,2.475,4.06e-11,5.16e-13
+sys_toroidal_CQ_t5ms_nr44_L2,4,default,1,0,47.857755159,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.246,34.983,1.16e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,4,default,1,0,47.857755159,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.258,9.005,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,4,default,2,0,47.741513909,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.250,34.806,1.16e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,4,default,2,0,47.741513909,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.256,9.049,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,4,euclid,1,0,10.914087569,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,1.926,2.352,4.46e-10,6.55e-11
+sys_toroidal_CQ_t5ms_nr44_L2,4,euclid,1,0,10.914087569,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.894,1.331,4.11e-11,5.15e-13
+sys_toroidal_CQ_t5ms_nr44_L2,4,euclid,2,0,10.899571710,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,1.918,2.370,4.46e-10,6.55e-11
+sys_toroidal_CQ_t5ms_nr44_L2,4,euclid,2,0,10.899571710,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.876,1.343,4.11e-11,5.15e-13
+sys_toroidal_CQ_t5ms_nr44_L2,11,default,1,0,28.355476266,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.104,17.162,6.29e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,11,default,1,0,28.355476266,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.112,7.941,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,11,default,2,0,28.364680816,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.106,17.213,6.29e+01,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,11,default,2,0,28.364680816,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.113,7.917,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,11,euclid,1,0,6.092861754,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.727,1.086,4.50e-10,6.58e-11
+sys_toroidal_CQ_t5ms_nr44_L2,11,euclid,1,0,6.092861754,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.715,0.553,3.98e-11,5.10e-13
+sys_toroidal_CQ_t5ms_nr44_L2,11,euclid,2,0,6.103313393,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.725,1.091,4.50e-10,6.58e-11
+sys_toroidal_CQ_t5ms_nr44_L2,11,euclid,2,0,6.103313393,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.709,0.574,3.98e-11,5.10e-13
+sys_toroidal_CQ_t5ms_nr44_L2,22,default,1,0,19.729551761,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.073,11.749,4.60e+00,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,22,default,1,0,19.729551761,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.079,4.742,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,22,default,2,0,19.620780939,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.072,11.728,4.60e+00,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,22,default,2,0,19.620780939,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.079,4.674,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,22,euclid,1,0,5.135420571,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.381,0.845,4.28e-10,6.60e-11
+sys_toroidal_CQ_t5ms_nr44_L2,22,euclid,1,0,5.135420571,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.382,0.419,4.02e-11,5.05e-13
+sys_toroidal_CQ_t5ms_nr44_L2,22,euclid,2,0,5.118484738,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.386,0.850,4.28e-10,6.60e-11
+sys_toroidal_CQ_t5ms_nr44_L2,22,euclid,2,0,5.118484738,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.377,0.421,4.02e-11,5.05e-13
+sys_toroidal_CQ_t5ms_nr44_L2,44,default,1,0,16.984948367,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.050,8.422,1.35e+02,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,44,default,1,0,16.984948367,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.055,4.693,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,44,default,2,0,16.793864750,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.050,8.427,1.35e+02,1.00e+00
+sys_toroidal_CQ_t5ms_nr44_L2,44,default,2,0,16.793864750,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.055,4.649,-nan,inf
+sys_toroidal_CQ_t5ms_nr44_L2,44,euclid,1,0,5.081097394,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.211,0.688,4.47e-10,6.58e-11
+sys_toroidal_CQ_t5ms_nr44_L2,44,euclid,1,0,5.081097394,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.214,0.345,4.14e-11,5.57e-13
+sys_toroidal_CQ_t5ms_nr44_L2,44,euclid,2,0,5.057071927,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",20,converged,0.212,0.689,4.47e-10,6.58e-11
+sys_toroidal_CQ_t5ms_nr44_L2,44,euclid,2,0,5.057071927,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.210,0.347,4.14e-11,5.57e-13
+sys_toroidal_CQ_tf_nr44_L2,1,default,1,0,91.488974314,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.864,65.597,3.84e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,1,default,1,0,91.488974314,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.796,21.749,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,1,default,2,0,91.319423841,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.829,65.641,3.84e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,1,default,2,0,91.319423841,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.783,21.722,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,1,euclid,1,0,28.112862989,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.042,7.470,3.05e-09,4.85e-10
+sys_toroidal_CQ_tf_nr44_L2,1,euclid,1,0,28.112862989,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,6.816,4.329,1.78e-11,0.00e+00
+sys_toroidal_CQ_tf_nr44_L2,1,euclid,2,0,28.315633827,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",19,converged,7.095,7.510,3.05e-09,4.85e-10
+sys_toroidal_CQ_tf_nr44_L2,1,euclid,2,0,28.315633827,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,6.924,4.309,1.78e-11,0.00e+00
+sys_toroidal_CQ_tf_nr44_L2,2,default,1,0,51.512238440,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.426,33.114,2.80e+00,1.00e+00
+sys_toroidal_CQ_tf_nr44_L2,2,default,1,0,51.512238440,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.405,14.084,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,2,default,2,0,51.459184003,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.436,33.101,2.80e+00,1.00e+00
+sys_toroidal_CQ_tf_nr44_L2,2,default,2,0,51.459184003,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.408,14.033,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,2,euclid,1,0,16.629758720,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,3.632,3.733,3.72e-09,2.84e-10
+sys_toroidal_CQ_tf_nr44_L2,2,euclid,1,0,16.629758720,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.500,2.215,1.82e-11,1.06e-14
+sys_toroidal_CQ_tf_nr44_L2,2,euclid,2,0,16.547788472,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,3.540,3.761,3.72e-09,2.84e-10
+sys_toroidal_CQ_tf_nr44_L2,2,euclid,2,0,16.547788472,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.442,2.230,1.82e-11,1.06e-14
+sys_toroidal_CQ_tf_nr44_L2,4,default,1,0,33.745373803,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.219,17.308,1.54e+00,9.99e-01
+sys_toroidal_CQ_tf_nr44_L2,4,default,1,0,33.745373803,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.228,12.609,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,4,default,2,0,33.811844912,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.221,17.309,1.54e+00,9.99e-01
+sys_toroidal_CQ_tf_nr44_L2,4,default,2,0,33.811844912,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.226,12.671,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,4,euclid,1,0,10.145999568,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,1.782,1.968,2.74e-09,5.12e-10
+sys_toroidal_CQ_tf_nr44_L2,4,euclid,1,0,10.145999568,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.783,1.181,1.79e-11,7.72e-13
+sys_toroidal_CQ_tf_nr44_L2,4,euclid,2,0,10.157286456,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,1.811,1.969,2.74e-09,5.12e-10
+sys_toroidal_CQ_tf_nr44_L2,4,euclid,2,0,10.157286456,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.747,1.179,1.79e-11,7.72e-13
+sys_toroidal_CQ_tf_nr44_L2,11,default,1,0,17.046909954,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.099,8.497,3.04e+00,1.00e+00
+sys_toroidal_CQ_tf_nr44_L2,11,default,1,0,17.046909954,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.100,5.375,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,11,default,2,0,17.003688337,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.095,8.532,3.04e+00,1.00e+00
+sys_toroidal_CQ_tf_nr44_L2,11,default,2,0,17.003688337,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.102,5.316,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,11,euclid,1,0,5.816563400,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.681,0.917,2.66e-09,2.78e-10
+sys_toroidal_CQ_tf_nr44_L2,11,euclid,1,0,5.816563400,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.673,0.497,1.82e-11,7.89e-13
+sys_toroidal_CQ_tf_nr44_L2,11,euclid,2,0,5.743168623,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.674,0.918,2.66e-09,2.78e-10
+sys_toroidal_CQ_tf_nr44_L2,11,euclid,2,0,5.743168623,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.662,0.486,1.82e-11,7.89e-13
+sys_toroidal_CQ_tf_nr44_L2,22,default,1,0,13.834872754,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.068,5.835,2.94e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,22,default,1,0,13.834872754,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.074,4.730,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,22,default,2,0,13.690704203,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.067,5.817,2.94e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,22,default,2,0,13.690704203,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.074,4.689,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,22,euclid,1,0,18.078804722,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.360,0.721,2.74e-09,1.94e-10
+sys_toroidal_CQ_tf_nr44_L2,22,euclid,1,0,18.078804722,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.363,0.374,1.75e-11,8.48e-13
+sys_toroidal_CQ_tf_nr44_L2,22,euclid,2,0,8.948240970,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.361,0.735,2.74e-09,1.94e-10
+sys_toroidal_CQ_tf_nr44_L2,22,euclid,2,0,8.948240970,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.372,0.376,1.75e-11,8.48e-13
+sys_toroidal_CQ_tf_nr44_L2,44,default,1,0,15.134016626,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.046,8.215,3.14e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,44,default,1,0,15.134016626,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.052,3.134,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,44,default,2,0,17.901306105,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.047,8.211,3.14e+00,1.01e+00
+sys_toroidal_CQ_tf_nr44_L2,44,default,2,0,17.901306105,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.053,3.145,-nan,inf
+sys_toroidal_CQ_tf_nr44_L2,44,euclid,1,0,5.182549757,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.198,0.594,3.79e-09,6.49e-11
+sys_toroidal_CQ_tf_nr44_L2,44,euclid,1,0,5.182549757,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.199,0.303,1.80e-11,7.36e-13
+sys_toroidal_CQ_tf_nr44_L2,44,euclid,2,0,4.941060319,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",18,converged,0.199,0.594,3.79e-09,6.49e-11
+sys_toroidal_CQ_tf_nr44_L2,44,euclid,2,0,4.941060319,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.202,0.304,1.80e-11,7.36e-13
+sys_toroidal_injection_t0_nr44_L2,1,default,1,0,84.126072927,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.878,65.050,5.55e+01,4.17e-01
+sys_toroidal_injection_t0_nr44_L2,1,default,1,0,84.126072927,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.817,14.917,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,1,default,2,0,84.059450268,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.852,65.068,5.55e+01,4.17e-01
+sys_toroidal_injection_t0_nr44_L2,1,default,2,0,84.059450268,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.808,15.014,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,1,euclid,1,0,23.261976105,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,7.073,2.529,4.41e-12,3.87e-13
+sys_toroidal_injection_t0_nr44_L2,1,euclid,1,0,23.261976105,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,6.856,4.356,3.29e-12,0.00e+00
+sys_toroidal_injection_t0_nr44_L2,1,euclid,2,0,23.304856862,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,7.099,2.543,4.41e-12,3.87e-13
+sys_toroidal_injection_t0_nr44_L2,1,euclid,2,0,23.304856862,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,6.862,4.313,3.29e-12,0.00e+00
+sys_toroidal_injection_t0_nr44_L2,2,default,1,0,44.749298684,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.436,32.731,3.93e+01,2.99e-01
+sys_toroidal_injection_t0_nr44_L2,2,default,1,0,44.749298684,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.428,7.686,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,2,default,2,0,44.767424499,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.440,32.710,3.93e+01,2.99e-01
+sys_toroidal_injection_t0_nr44_L2,2,default,2,0,44.767424499,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.421,7.716,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,2,euclid,1,0,14.109065821,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,3.545,1.288,4.48e-12,3.85e-13
+sys_toroidal_injection_t0_nr44_L2,2,euclid,1,0,14.109065821,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,3.468,2.251,3.48e-12,3.44e-15
+sys_toroidal_injection_t0_nr44_L2,2,euclid,2,0,14.130073438,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,3.519,1.301,4.48e-12,3.85e-13
+sys_toroidal_injection_t0_nr44_L2,2,euclid,2,0,14.130073438,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,3.471,2.250,3.48e-12,3.44e-15
+sys_toroidal_injection_t0_nr44_L2,4,default,1,0,26.988369110,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.221,17.067,5.94e+01,8.48e-01
+sys_toroidal_injection_t0_nr44_L2,4,default,1,0,26.988369110,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.231,6.100,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,4,default,2,0,27.071432517,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",100,DIVERGED,0.224,17.138,5.94e+01,8.48e-01
+sys_toroidal_injection_t0_nr44_L2,4,default,2,0,27.071432517,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.231,6.105,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,4,euclid,1,0,9.388487162,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,1.815,0.732,4.77e-12,4.36e-13
+sys_toroidal_injection_t0_nr44_L2,4,euclid,1,0,9.388487162,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,1.796,1.320,3.39e-12,5.81e-14
+sys_toroidal_injection_t0_nr44_L2,4,euclid,2,0,9.360703804,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,1.824,0.723,4.77e-12,4.36e-13
+sys_toroidal_injection_t0_nr44_L2,4,euclid,2,0,9.360703804,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,1.806,1.302,3.39e-12,5.81e-14
+sys_toroidal_injection_t0_nr44_L2,11,default,1,0,24.711297332,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.096,16.759,4.39e+01,7.59e-01
+sys_toroidal_injection_t0_nr44_L2,11,default,1,0,24.711297332,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.104,4.728,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,11,default,2,0,24.785342987,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.097,16.820,4.39e+01,7.59e-01
+sys_toroidal_injection_t0_nr44_L2,11,default,2,0,24.785342987,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.104,4.730,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,11,euclid,1,0,5.142491276,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.667,0.307,4.61e-12,3.99e-13
+sys_toroidal_injection_t0_nr44_L2,11,euclid,1,0,5.142491276,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.657,0.508,3.40e-12,6.06e-14
+sys_toroidal_injection_t0_nr44_L2,11,euclid,2,0,5.359059595,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.676,0.306,4.61e-12,3.99e-13
+sys_toroidal_injection_t0_nr44_L2,11,euclid,2,0,5.359059595,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.659,0.526,3.40e-12,6.06e-14
+sys_toroidal_injection_t0_nr44_L2,22,default,1,0,17.833965653,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.068,11.534,1.27e+02,1.32e+00
+sys_toroidal_injection_t0_nr44_L2,22,default,1,0,17.833965653,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.075,3.091,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,22,default,2,0,17.858082597,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.068,11.535,1.27e+02,1.32e+00
+sys_toroidal_injection_t0_nr44_L2,22,default,2,0,17.858082597,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.075,3.082,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,22,euclid,1,0,4.408250037,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.353,0.237,4.17e-12,3.65e-13
+sys_toroidal_injection_t0_nr44_L2,22,euclid,1,0,4.408250037,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.360,0.402,3.12e-12,4.63e-14
+sys_toroidal_injection_t0_nr44_L2,22,euclid,2,0,4.404620503,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.355,0.238,4.17e-12,3.65e-13
+sys_toroidal_injection_t0_nr44_L2,22,euclid,2,0,4.404620503,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.355,0.411,3.12e-12,4.63e-14
+sys_toroidal_injection_t0_nr44_L2,44,default,1,0,15.041960387,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.047,8.184,6.22e+01,5.12e-01
+sys_toroidal_injection_t0_nr44_L2,44,default,1,0,15.041960387,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.052,3.036,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,44,default,2,0,14.909786438,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",200,DIVERGED,0.046,8.164,6.22e+01,5.12e-01
+sys_toroidal_injection_t0_nr44_L2,44,default,2,0,14.909786438,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.052,3.041,-nan,inf
+sys_toroidal_injection_t0_nr44_L2,44,euclid,1,0,4.518247054,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.199,0.201,4.08e-12,3.82e-13
+sys_toroidal_injection_t0_nr44_L2,44,euclid,1,0,4.518247054,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.204,0.330,3.19e-12,4.49e-14
+sys_toroidal_injection_t0_nr44_L2,44,euclid,2,0,4.532446245,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",6,converged,0.195,0.202,4.08e-12,3.82e-13
+sys_toroidal_injection_t0_nr44_L2,44,euclid,2,0,4.532446245,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",4,converged,0.200,0.332,3.19e-12,4.49e-14
+sys_toroidal_injection_tf_nr44_L2,1,default,1,0,681.217446171,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.907,658.876,9.51e+00,7.09e-01
+sys_toroidal_injection_tf_nr44_L2,1,default,1,0,681.217446171,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,1.413,13.886,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,1,default,2,0,677.997290670,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.914,658.269,9.51e+00,7.09e-01
+sys_toroidal_injection_tf_nr44_L2,1,default,2,0,677.997290670,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.862,13.874,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,1,euclid,1,0,78.319113708,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",116,converged,7.450,56.122,4.14e-10,5.35e-11
+sys_toroidal_injection_tf_nr44_L2,1,euclid,1,0,78.319113708,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.127,4.757,4.55e-11,0.00e+00
+sys_toroidal_injection_tf_nr44_L2,1,euclid,2,0,77.667377192,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",116,converged,7.341,55.946,4.14e-10,5.35e-11
+sys_toroidal_injection_tf_nr44_L2,1,euclid,2,0,77.667377192,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,7.169,4.733,4.55e-11,0.00e+00
+sys_toroidal_injection_tf_nr44_L2,2,default,1,0,345.080287220,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.454,331.343,9.99e+00,7.02e-01
+sys_toroidal_injection_tf_nr44_L2,2,default,1,0,345.080287220,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.431,9.329,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,2,default,2,0,344.593489140,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.460,330.801,9.99e+00,7.02e-01
+sys_toroidal_injection_tf_nr44_L2,2,default,2,0,344.593489140,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.444,9.355,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,2,euclid,1,0,41.346848992,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",115,converged,3.738,27.847,4.61e-10,7.83e-11
+sys_toroidal_injection_tf_nr44_L2,2,euclid,1,0,41.346848992,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.603,2.507,4.37e-11,3.37e-13
+sys_toroidal_injection_tf_nr44_L2,2,euclid,2,0,41.362528759,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",115,converged,3.739,27.989,4.61e-10,7.83e-11
+sys_toroidal_injection_tf_nr44_L2,2,euclid,2,0,41.362528759,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,3.589,2.488,4.37e-11,3.37e-13
+sys_toroidal_injection_tf_nr44_L2,4,default,1,0,183.722815113,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.233,172.685,9.86e+00,7.02e-01
+sys_toroidal_injection_tf_nr44_L2,4,default,1,0,183.722815113,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.242,7.200,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,4,default,2,0,183.864334375,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.237,172.815,9.86e+00,7.02e-01
+sys_toroidal_injection_tf_nr44_L2,4,default,2,0,183.864334375,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.242,7.192,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,4,euclid,1,0,23.614749712,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",114,converged,1.891,15.102,4.36e-10,9.08e-11
+sys_toroidal_injection_tf_nr44_L2,4,euclid,1,0,23.614749712,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.825,1.368,4.58e-11,4.13e-13
+sys_toroidal_injection_tf_nr44_L2,4,euclid,2,0,23.359321716,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",114,converged,1.848,14.953,4.36e-10,9.08e-11
+sys_toroidal_injection_tf_nr44_L2,4,euclid,2,0,23.359321716,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,1.803,1.335,4.58e-11,4.13e-13
+sys_toroidal_injection_tf_nr44_L2,11,default,1,0,92.768753782,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.100,85.317,9.76e+00,7.03e-01
+sys_toroidal_injection_tf_nr44_L2,11,default,1,0,92.768753782,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.107,4.259,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,11,default,2,0,92.881567553,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.103,85.431,9.76e+00,7.03e-01
+sys_toroidal_injection_tf_nr44_L2,11,default,2,0,92.881567553,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.106,4.243,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,11,euclid,1,0,12.898929827,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.691,7.961,8.30e-10,3.38e-11
+sys_toroidal_injection_tf_nr44_L2,11,euclid,1,0,12.898929827,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.678,0.547,4.63e-11,2.91e-13
+sys_toroidal_injection_tf_nr44_L2,11,euclid,2,0,13.003837103,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.705,8.029,8.30e-10,3.38e-11
+sys_toroidal_injection_tf_nr44_L2,11,euclid,2,0,13.003837103,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.684,0.557,4.63e-11,2.91e-13
+sys_toroidal_injection_tf_nr44_L2,22,default,1,0,65.022316901,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.069,58.010,1.04e+01,7.05e-01
+sys_toroidal_injection_tf_nr44_L2,22,default,1,0,65.022316901,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.076,3.729,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,22,default,2,0,65.346473210,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.069,58.352,1.04e+01,7.05e-01
+sys_toroidal_injection_tf_nr44_L2,22,default,2,0,65.346473210,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.076,3.761,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,22,euclid,1,0,10.845098721,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.380,6.611,5.42e-10,7.84e-11
+sys_toroidal_injection_tf_nr44_L2,22,euclid,1,0,10.845098721,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.365,0.441,4.49e-11,3.27e-13
+sys_toroidal_injection_tf_nr44_L2,22,euclid,2,0,10.853894830,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.367,6.618,5.42e-10,7.84e-11
+sys_toroidal_injection_tf_nr44_L2,22,euclid,2,0,10.853894830,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.368,0.444,4.49e-11,3.27e-13
+sys_toroidal_injection_tf_nr44_L2,44,default,1,0,48.301262881,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.047,41.136,1.05e+01,7.03e-01
+sys_toroidal_injection_tf_nr44_L2,44,default,1,0,48.301262881,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.053,3.331,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,44,default,2,0,48.383619822,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",1000,DIVERGED,0.049,41.292,1.05e+01,7.03e-01
+sys_toroidal_injection_tf_nr44_L2,44,default,2,0,48.383619822,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",0,DIVERGED,0.054,3.339,-nan,inf
+sys_toroidal_injection_tf_nr44_L2,44,euclid,1,0,9.770913560,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.203,5.390,1.01e-09,9.32e-11
+sys_toroidal_injection_tf_nr44_L2,44,euclid,1,0,9.770913560,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.200,0.342,4.49e-11,3.05e-13
+sys_toroidal_injection_tf_nr44_L2,44,euclid,2,0,9.740180969,diag,"BJ(r,1/blk) AMG V-cyc / GMRES",113,converged,0.204,5.379,1.01e-09,9.32e-11
+sys_toroidal_injection_tf_nr44_L2,44,euclid,2,0,9.740180969,diag,"BJ(r,1/blk) GMRES+AMG / FGMRES",3,converged,0.199,0.338,4.49e-11,3.05e-13

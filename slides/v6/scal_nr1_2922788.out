@@ -1,0 +1,877 @@
+Systems: sys_toroidal_CQ_t10ms_nr44_L2 sys_toroidal_CQ_t20ms_nr44_L2 sys_toroidal_CQ_t29ms_nr44_L2 sys_toroidal_CQ_t40ms_nr44_L2 sys_toroidal_CQ_t49ms_nr44_L2 sys_toroidal_CQ_t5ms_nr44_L2 sys_toroidal_CQ_tf_nr44_L2 sys_toroidal_injection_t0_nr44_L2 sys_toroidal_injection_tf_nr44_L2
+Nr = 44, LEVEL = 2, -scale diag, NPROCS = 1 2 4 11 22 44, smoothers = default euclid, 2 repeats
+##### sys_toroidal_CQ_t10ms_nr44_L2 #####
+sys_toroidal_CQ_t10ms_nr44_L2  n = 1  default  run 1: exit 0, wall 98.069396156 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.925 s  solve   65.989 s  res 3.25e+00  err 9.93e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.852 s  solve   27.814 s  res -nan  err inf
+                   inner GMRES iterations: 1986 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 1  default  run 2: exit 0, wall 98.055063889 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.907 s  solve   66.098 s  res 3.25e+00  err 9.93e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.851 s  solve   27.848 s  res -nan  err inf
+                   inner GMRES iterations: 1986 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 28.510359586 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   7.417 s  solve    6.689 s  res 3.63e-10  err 7.57e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.245 s  solve    4.662 s  res 3.95e-11  err 0.00e+00
+                   inner GMRES iterations: 397 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 28.647215023 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   7.466 s  solve    6.731 s  res 3.63e-10  err 7.57e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.292 s  solve    4.655 s  res 3.95e-11  err 0.00e+00
+                   inner GMRES iterations: 397 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 2  default  run 1: exit 0, wall 58.394052494 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.460 s  solve   33.294 s  res 6.90e+00  err 9.68e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.454 s  solve   20.600 s  res -nan  err inf
+                   inner GMRES iterations: 1454 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 2  default  run 2: exit 0, wall 58.456658967 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.462 s  solve   33.359 s  res 6.90e+00  err 9.68e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.469 s  solve   20.623 s  res -nan  err inf
+                   inner GMRES iterations: 1454 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 17.093670348 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   3.802 s  solve    3.485 s  res 3.21e-10  err 7.65e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.741 s  solve    2.432 s  res 3.96e-11  err 3.80e-13
+                   inner GMRES iterations: 199 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 16.984817539 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   3.819 s  solve    3.483 s  res 3.21e-10  err 7.65e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.726 s  solve    2.394 s  res 3.96e-11  err 3.80e-13
+                   inner GMRES iterations: 199 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 4  default  run 1: exit 0, wall 30.342380043 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.245 s  solve   17.462 s  res 8.39e+00  err 9.86e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.256 s  solve    9.025 s  res -nan  err inf
+                   inner GMRES iterations: 616 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 4  default  run 2: exit 0, wall 30.360267888 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.245 s  solve   17.471 s  res 8.39e+00  err 9.86e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.257 s  solve    9.059 s  res -nan  err inf
+                   inner GMRES iterations: 616 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.403126738 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   1.952 s  solve    1.871 s  res 3.28e-10  err 7.80e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.879 s  solve    1.286 s  res 4.30e-11  err 5.89e-13
+                   inner GMRES iterations: 100 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.485584356 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   1.976 s  solve    1.869 s  res 3.28e-10  err 7.80e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.914 s  solve    1.281 s  res 4.30e-11  err 5.89e-13
+                   inner GMRES iterations: 100 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 11  default  run 1: exit 0, wall 18.607881564 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.107 s  solve    8.645 s  res 1.79e+00  err 9.94e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.111 s  solve    6.753 s  res -nan  err inf
+                   inner GMRES iterations: 460 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 11  default  run 2: exit 0, wall 18.559300916 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.109 s  solve    8.632 s  res 1.79e+00  err 9.94e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.110 s  solve    6.728 s  res -nan  err inf
+                   inner GMRES iterations: 460 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.849354319 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.734 s  solve    0.863 s  res 3.38e-10  err 7.74e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.713 s  solve    0.541 s  res 4.28e-11  err 5.75e-13
+                   inner GMRES iterations: 37 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 5.854575848 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.739 s  solve    0.857 s  res 3.38e-10  err 7.74e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.714 s  solve    0.538 s  res 4.28e-11  err 5.75e-13
+                   inner GMRES iterations: 37 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 22  default  run 1: exit 0, wall 13.783532492 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.072 s  solve    5.913 s  res 7.18e+00  err 9.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.078 s  solve    4.656 s  res -nan  err inf
+                   inner GMRES iterations: 298 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 22  default  run 2: exit 0, wall 13.794641935 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.073 s  solve    5.904 s  res 7.18e+00  err 9.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.080 s  solve    4.658 s  res -nan  err inf
+                   inner GMRES iterations: 298 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 4.858501223 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.384 s  solve    0.661 s  res 3.08e-10  err 7.55e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.379 s  solve    0.396 s  res 4.09e-11  err 4.27e-13
+                   inner GMRES iterations: 19 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 4.897778534 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.382 s  solve    0.665 s  res 3.08e-10  err 7.55e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.381 s  solve    0.399 s  res 4.09e-11  err 4.27e-13
+                   inner GMRES iterations: 19 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 44  default  run 1: exit 0, wall 11.666926019 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.049 s  solve    4.255 s  res 1.05e+01  err 9.65e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.055 s  solve    3.542 s  res -nan  err inf
+                   inner GMRES iterations: 221 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 44  default  run 2: exit 0, wall 11.677564155 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.049 s  solve    4.230 s  res 1.05e+01  err 9.65e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.055 s  solve    3.584 s  res -nan  err inf
+                   inner GMRES iterations: 221 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 4.892575207 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.211 s  solve    0.542 s  res 3.42e-10  err 7.50e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.211 s  solve    0.319 s  res 3.96e-11  err 4.63e-13
+                   inner GMRES iterations: 10 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t10ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 4.973714401 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    16  converged setup   0.213 s  solve    0.542 s  res 3.42e-10  err 7.50e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.211 s  solve    0.319 s  res 3.96e-11  err 4.63e-13
+                   inner GMRES iterations: 10 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_t20ms_nr44_L2 #####
+sys_toroidal_CQ_t20ms_nr44_L2  n = 1  default  run 1: exit 0, wall 88.991847455 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.921 s  solve   66.080 s  res 1.07e+01  err 8.06e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.853 s  solve   18.693 s  res -nan  err inf
+                   inner GMRES iterations: 1354 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 1  default  run 2: exit 0, wall 88.753471812 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.910 s  solve   66.008 s  res 1.07e+01  err 8.06e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.851 s  solve   18.645 s  res -nan  err inf
+                   inner GMRES iterations: 1354 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 31.466343346 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    23  converged setup   7.399 s  solve    9.684 s  res 6.71e-09  err 2.98e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.252 s  solve    4.645 s  res 3.82e-11  err 0.00e+00
+                   inner GMRES iterations: 399 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 31.351958218 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    23  converged setup   7.401 s  solve    9.649 s  res 6.71e-09  err 2.98e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.207 s  solve    4.605 s  res 3.82e-11  err 0.00e+00
+                   inner GMRES iterations: 399 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 2  default  run 1: exit 0, wall 56.819350129 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.475 s  solve   33.473 s  res 1.07e+01  err 8.07e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.453 s  solve   18.956 s  res -nan  err inf
+                   inner GMRES iterations: 1348 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 2  default  run 2: exit 0, wall 56.863520419 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.479 s  solve   33.413 s  res 1.07e+01  err 8.07e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.457 s  solve   19.040 s  res -nan  err inf
+                   inner GMRES iterations: 1348 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 17.136097226 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   3.789 s  solve    3.675 s  res 6.35e-09  err 1.17e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.687 s  solve    2.419 s  res 3.85e-11  err 3.98e-13
+                   inner GMRES iterations: 201 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 17.220787294 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   3.775 s  solve    3.709 s  res 6.35e-09  err 1.17e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.706 s  solve    2.428 s  res 3.85e-11  err 3.98e-13
+                   inner GMRES iterations: 201 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 4  default  run 1: exit 0, wall 33.004041391 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.247 s  solve   17.592 s  res 9.39e+00  err 8.56e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.265 s  solve   11.568 s  res -nan  err inf
+                   inner GMRES iterations: 801 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 4  default  run 2: exit 0, wall 32.922574916 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.246 s  solve   17.467 s  res 9.39e+00  err 8.56e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.253 s  solve   11.530 s  res -nan  err inf
+                   inner GMRES iterations: 801 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.576082121 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   1.918 s  solve    2.014 s  res 7.16e-09  err 9.04e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.912 s  solve    1.289 s  res 3.85e-11  err 4.58e-13
+                   inner GMRES iterations: 102 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.527094563 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   1.947 s  solve    1.987 s  res 7.16e-09  err 9.04e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.892 s  solve    1.292 s  res 3.85e-11  err 4.58e-13
+                   inner GMRES iterations: 102 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 11  default  run 1: exit 0, wall 17.564867051 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.107 s  solve    8.647 s  res 6.01e+00  err 9.25e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.112 s  solve    5.455 s  res -nan  err inf
+                   inner GMRES iterations: 362 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 11  default  run 2: exit 0, wall 17.312662395 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.104 s  solve    8.650 s  res 6.01e+00  err 9.25e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.112 s  solve    5.449 s  res -nan  err inf
+                   inner GMRES iterations: 362 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.917088463 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.731 s  solve    0.940 s  res 6.99e-09  err 8.77e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.706 s  solve    0.545 s  res 3.92e-11  err 5.23e-13
+                   inner GMRES iterations: 39 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 5.943135070 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.719 s  solve    0.919 s  res 6.99e-09  err 8.77e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.711 s  solve    0.547 s  res 3.92e-11  err 5.23e-13
+                   inner GMRES iterations: 39 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 22  default  run 1: exit 0, wall 13.916932244 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.072 s  solve    5.900 s  res 3.71e+00  err 9.30e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.078 s  solve    4.768 s  res -nan  err inf
+                   inner GMRES iterations: 304 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 22  default  run 2: exit 0, wall 13.863598116 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.072 s  solve    5.909 s  res 3.71e+00  err 9.30e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.079 s  solve    4.737 s  res -nan  err inf
+                   inner GMRES iterations: 304 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 4.960717571 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.383 s  solve    0.713 s  res 6.17e-09  err 5.45e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.378 s  solve    0.404 s  res 3.84e-11  err 5.20e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 4.960205336 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.386 s  solve    0.714 s  res 6.17e-09  err 5.45e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.380 s  solve    0.411 s  res 3.84e-11  err 5.20e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 44  default  run 1: exit 0, wall 12.852606215 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.050 s  solve    4.239 s  res 3.74e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.054 s  solve    4.820 s  res -nan  err inf
+                   inner GMRES iterations: 295 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 44  default  run 2: exit 0, wall 12.771279587 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.051 s  solve    4.237 s  res 3.74e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.056 s  solve    4.783 s  res -nan  err inf
+                   inner GMRES iterations: 295 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 4.968177128 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.209 s  solve    0.578 s  res 5.59e-09  err 8.36e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.215 s  solve    0.343 s  res 3.89e-11  err 5.49e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t20ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 4.954630179 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    17  converged setup   0.215 s  solve    0.582 s  res 5.59e-09  err 8.36e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.211 s  solve    0.341 s  res 3.89e-11  err 5.49e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_t29ms_nr44_L2 #####
+sys_toroidal_CQ_t29ms_nr44_L2  n = 1  default  run 1: exit 0, wall 683.567102210 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.922 s  solve  654.636 s  res 3.38e+00  err 7.87e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   1.343 s  solve   21.595 s  res -nan  err inf
+                   inner GMRES iterations: 1556 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 1  default  run 2: exit 0, wall 681.150486687 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.936 s  solve  654.011 s  res 3.38e+00  err 7.87e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.888 s  solve   21.512 s  res -nan  err inf
+                   inner GMRES iterations: 1556 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 75.746547135 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   108  converged setup   7.836 s  solve   53.051 s  res 2.22e-10  err 7.95e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.384 s  solve    4.609 s  res 3.63e-11  err 0.00e+00
+                   inner GMRES iterations: 405 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 75.441950856 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   108  converged setup   7.496 s  solve   53.407 s  res 2.22e-10  err 7.95e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.417 s  solve    4.637 s  res 3.63e-11  err 0.00e+00
+                   inner GMRES iterations: 405 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 2  default  run 1: exit 0, wall 348.553142798 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.455 s  solve  330.475 s  res 3.41e+00  err 7.77e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.454 s  solve   13.397 s  res -nan  err inf
+                   inner GMRES iterations: 967 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 2  default  run 2: exit 0, wall 347.734126730 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.479 s  solve  329.881 s  res 3.41e+00  err 7.77e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.459 s  solve   13.407 s  res -nan  err inf
+                   inner GMRES iterations: 967 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 40.885117535 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   108  converged setup   3.879 s  solve   27.261 s  res 2.16e-10  err 7.78e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.734 s  solve    2.415 s  res 3.71e-11  err 1.83e-14
+                   inner GMRES iterations: 204 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 41.377221823 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   108  converged setup   4.027 s  solve   27.434 s  res 2.16e-10  err 7.78e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.917 s  solve    2.474 s  res 3.71e-11  err 1.83e-14
+                   inner GMRES iterations: 204 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 4  default  run 1: exit 0, wall 183.837758045 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.244 s  solve  173.339 s  res 3.42e+00  err 7.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.254 s  solve    6.651 s  res -nan  err inf
+                   inner GMRES iterations: 470 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 4  default  run 2: exit 0, wall 183.821405426 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.250 s  solve  173.193 s  res 3.42e+00  err 7.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.255 s  solve    6.663 s  res -nan  err inf
+                   inner GMRES iterations: 470 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 23.205135033 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   1.961 s  solve   14.606 s  res 1.21e-10  err 3.72e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.931 s  solve    1.297 s  res 3.80e-11  err 3.48e-13
+                   inner GMRES iterations: 105 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 23.053117077 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   1.948 s  solve   14.515 s  res 1.21e-10  err 3.72e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.903 s  solve    1.290 s  res 3.80e-11  err 3.48e-13
+                   inner GMRES iterations: 105 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 11  default  run 1: exit 0, wall 96.303809651 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.106 s  solve   85.180 s  res 3.42e+00  err 7.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.110 s  solve    7.921 s  res -nan  err inf
+                   inner GMRES iterations: 543 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 11  default  run 2: exit 0, wall 96.550686352 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.107 s  solve   85.339 s  res 3.42e+00  err 7.76e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.110 s  solve    7.976 s  res -nan  err inf
+                   inner GMRES iterations: 543 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 12.935883025 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   0.742 s  solve    7.861 s  res 3.56e-10  err 7.30e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.721 s  solve    0.579 s  res 3.62e-11  err 4.19e-13
+                   inner GMRES iterations: 42 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 13.038169779 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   0.743 s  solve    7.934 s  res 3.56e-10  err 7.30e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.729 s  solve    0.586 s  res 3.62e-11  err 4.19e-13
+                   inner GMRES iterations: 42 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 22  default  run 1: exit 0, wall 67.850361835 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.072 s  solve   58.420 s  res 3.41e+00  err 7.75e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.079 s  solve    6.175 s  res -nan  err inf
+                   inner GMRES iterations: 416 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 22  default  run 2: exit 0, wall 68.052777924 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.072 s  solve   58.644 s  res 3.41e+00  err 7.75e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.079 s  solve    6.203 s  res -nan  err inf
+                   inner GMRES iterations: 416 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 10.724743895 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   0.390 s  solve    6.450 s  res 3.32e-10  err 6.97e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.380 s  solve    0.420 s  res 3.60e-11  err 4.36e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 10.779134920 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   107  converged setup   0.401 s  solve    6.498 s  res 3.32e-10  err 6.97e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.387 s  solve    0.415 s  res 3.60e-11  err 4.36e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 44  default  run 1: exit 0, wall 50.318994723 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.049 s  solve   41.827 s  res 3.43e+00  err 7.77e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.056 s  solve    4.623 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 44  default  run 2: exit 0, wall 50.181643923 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.049 s  solve   41.779 s  res 3.43e+00  err 7.77e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.055 s  solve    4.632 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 9.637339964 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   106  converged setup   0.212 s  solve    5.248 s  res 1.08e-10  err 4.36e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.213 s  solve    0.344 s  res 3.72e-11  err 4.34e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t29ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 11.417510000 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   106  converged setup   0.216 s  solve    5.241 s  res 1.08e-10  err 4.36e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.212 s  solve    0.345 s  res 3.72e-11  err 4.34e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_t40ms_nr44_L2 #####
+sys_toroidal_CQ_t40ms_nr44_L2  n = 1  default  run 1: exit 0, wall 721.854595359 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.934 s  solve  654.969 s  res 1.67e+00  err 9.62e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   2.946 s  solve   19.713 s  res -nan  err inf
+                   inner GMRES iterations: 1425 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 1  default  run 2: exit 0, wall 687.076665819 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.910 s  solve  653.555 s  res 1.67e+00  err 9.62e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   1.637 s  solve   19.645 s  res -nan  err inf
+                   inner GMRES iterations: 1425 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 33.110785411 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.521 s  solve    8.230 s  res 2.90e-10  err 7.23e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.206 s  solve    4.588 s  res 2.49e-11  err 0.00e+00
+                   inner GMRES iterations: 399 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 29.276414390 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.278 s  solve    7.844 s  res 2.90e-10  err 7.23e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.090 s  solve    4.599 s  res 2.49e-11  err 0.00e+00
+                   inner GMRES iterations: 399 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 2  default  run 1: exit 0, wall 345.086250643 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.439 s  solve  327.970 s  res 1.68e+00  err 9.61e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.432 s  solve   12.364 s  res -nan  err inf
+                   inner GMRES iterations: 898 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 2  default  run 2: exit 0, wall 345.287985080 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.456 s  solve  328.250 s  res 1.68e+00  err 9.61e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.440 s  solve   12.466 s  res -nan  err inf
+                   inner GMRES iterations: 898 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 17.569127037 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   3.701 s  solve    4.155 s  res 2.95e-10  err 7.31e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.696 s  solve    2.347 s  res 2.46e-11  err 6.39e-13
+                   inner GMRES iterations: 201 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 17.247676263 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   3.683 s  solve    4.080 s  res 2.95e-10  err 7.31e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.603 s  solve    2.335 s  res 2.46e-11  err 6.39e-13
+                   inner GMRES iterations: 201 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 4  default  run 1: exit 0, wall 182.003517271 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.235 s  solve  171.374 s  res 1.66e+00  err 9.60e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.239 s  solve    6.791 s  res -nan  err inf
+                   inner GMRES iterations: 479 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 4  default  run 2: exit 0, wall 183.036409356 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.240 s  solve  172.344 s  res 1.66e+00  err 9.60e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.240 s  solve    6.852 s  res -nan  err inf
+                   inner GMRES iterations: 479 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.943766675 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   1.992 s  solve    2.200 s  res 2.97e-10  err 7.31e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   2.025 s  solve    1.253 s  res 2.45e-11  err 7.69e-13
+                   inner GMRES iterations: 102 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.652810836 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   1.870 s  solve    2.201 s  res 2.97e-10  err 7.31e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.859 s  solve    1.272 s  res 2.45e-11  err 7.69e-13
+                   inner GMRES iterations: 102 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 11  default  run 1: exit 0, wall 91.608248894 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.100 s  solve   84.841 s  res 1.67e+00  err 9.58e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.107 s  solve    3.547 s  res -nan  err inf
+                   inner GMRES iterations: 239 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 11  default  run 2: exit 0, wall 91.747331517 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.102 s  solve   84.978 s  res 1.67e+00  err 9.58e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.106 s  solve    3.548 s  res -nan  err inf
+                   inner GMRES iterations: 239 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.968339051 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.714 s  solve    1.004 s  res 3.01e-10  err 7.33e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.701 s  solve    0.542 s  res 2.30e-11  err 7.40e-13
+                   inner GMRES iterations: 39 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 5.942289989 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.702 s  solve    1.014 s  res 3.01e-10  err 7.33e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.702 s  solve    0.524 s  res 2.30e-11  err 7.40e-13
+                   inner GMRES iterations: 39 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 22  default  run 1: exit 0, wall 64.819649441 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.071 s  solve   58.182 s  res 1.67e+00  err 9.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.077 s  solve    3.364 s  res -nan  err inf
+                   inner GMRES iterations: 223 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 22  default  run 2: exit 0, wall 64.840855187 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.070 s  solve   58.160 s  res 1.67e+00  err 9.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.077 s  solve    3.373 s  res -nan  err inf
+                   inner GMRES iterations: 223 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 4.997460920 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.371 s  solve    0.792 s  res 2.93e-10  err 7.32e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.370 s  solve    0.400 s  res 2.44e-11  err 6.02e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 4.993819912 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.373 s  solve    0.794 s  res 2.93e-10  err 7.32e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.375 s  solve    0.390 s  res 2.44e-11  err 6.02e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 44  default  run 1: exit 0, wall 48.614219694 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.048 s  solve   41.425 s  res 1.67e+00  err 9.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.054 s  solve    3.375 s  res -nan  err inf
+                   inner GMRES iterations: 215 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 44  default  run 2: exit 0, wall 48.379217636 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.048 s  solve   41.321 s  res 1.67e+00  err 9.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.054 s  solve    3.315 s  res -nan  err inf
+                   inner GMRES iterations: 215 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 4.983780957 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.204 s  solve    0.641 s  res 2.91e-10  err 7.30e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.206 s  solve    0.321 s  res 2.46e-11  err 5.41e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t40ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 5.171765008 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.205 s  solve    0.640 s  res 2.91e-10  err 7.30e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.204 s  solve    0.321 s  res 2.46e-11  err 5.41e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_t49ms_nr44_L2 #####
+sys_toroidal_CQ_t49ms_nr44_L2  n = 1  default  run 1: exit 0, wall 545.624496790 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   800  DIVERGED  setup   0.872 s  solve  521.426 s  res 1.43e+00  err 9.81e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.822 s  solve   20.035 s  res -nan  err inf
+                   inner GMRES iterations: 1456 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 1  default  run 2: exit 0, wall 545.056836681 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   800  DIVERGED  setup   0.850 s  solve  520.858 s  res 1.43e+00  err 9.81e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.823 s  solve   20.137 s  res -nan  err inf
+                   inner GMRES iterations: 1456 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 29.354155362 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.271 s  solve    7.751 s  res 3.78e-10  err 5.14e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.246 s  solve    4.451 s  res 2.07e-11  err 0.00e+00
+                   inner GMRES iterations: 396 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 28.834209611 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.211 s  solve    7.695 s  res 3.78e-10  err 5.14e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.032 s  solve    4.431 s  res 2.07e-11  err 0.00e+00
+                   inner GMRES iterations: 396 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 2  default  run 1: exit 0, wall 341.856994141 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.444 s  solve  327.888 s  res 1.36e+00  err 9.33e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.421 s  solve    9.624 s  res -nan  err inf
+                   inner GMRES iterations: 693 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 2  default  run 2: exit 0, wall 341.527198563 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.444 s  solve  327.526 s  res 1.36e+00  err 9.33e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.421 s  solve    9.629 s  res -nan  err inf
+                   inner GMRES iterations: 693 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 17.599914867 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   3.661 s  solve    3.971 s  res 3.88e-10  err 5.27e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.510 s  solve    2.222 s  res 2.13e-11  err 8.26e-13
+                   inner GMRES iterations: 198 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 16.911180589 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   3.625 s  solve    3.960 s  res 3.88e-10  err 5.27e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.536 s  solve    2.229 s  res 2.13e-11  err 8.26e-13
+                   inner GMRES iterations: 198 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 4  default  run 1: exit 0, wall 183.326983024 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.226 s  solve  171.517 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.232 s  solve    8.003 s  res -nan  err inf
+                   inner GMRES iterations: 564 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 4  default  run 2: exit 0, wall 183.528664858 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.227 s  solve  171.668 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.234 s  solve    8.022 s  res -nan  err inf
+                   inner GMRES iterations: 564 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.351112422 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   1.827 s  solve    2.097 s  res 4.91e-10  err 5.35e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.785 s  solve    1.212 s  res 2.32e-11  err 8.33e-13
+                   inner GMRES iterations: 99 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.369695930 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   1.822 s  solve    2.108 s  res 4.91e-10  err 5.35e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.819 s  solve    1.205 s  res 2.32e-11  err 8.33e-13
+                   inner GMRES iterations: 99 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 11  default  run 1: exit 0, wall 92.733974528 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.095 s  solve   84.457 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.103 s  solve    5.068 s  res -nan  err inf
+                   inner GMRES iterations: 346 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 11  default  run 2: exit 0, wall 92.456123344 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.095 s  solve   84.222 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.103 s  solve    5.046 s  res -nan  err inf
+                   inner GMRES iterations: 346 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.901185785 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.683 s  solve    0.971 s  res 5.51e-10  err 5.28e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.681 s  solve    0.500 s  res 2.04e-11  err 9.86e-13
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 12.704807764 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.686 s  solve    0.984 s  res 5.51e-10  err 5.28e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.681 s  solve    0.515 s  res 2.04e-11  err 9.86e-13
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 22  default  run 1: exit 0, wall 65.612860617 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.067 s  solve   57.684 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.074 s  solve    4.682 s  res -nan  err inf
+                   inner GMRES iterations: 317 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 22  default  run 2: exit 0, wall 65.572876860 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.067 s  solve   57.614 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.074 s  solve    4.707 s  res -nan  err inf
+                   inner GMRES iterations: 317 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 4.938216782 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.365 s  solve    0.773 s  res 4.61e-10  err 5.44e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.357 s  solve    0.375 s  res 2.06e-11  err 1.05e-12
+                   inner GMRES iterations: 18 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 4.919142225 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.362 s  solve    0.770 s  res 4.61e-10  err 5.44e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.360 s  solve    0.378 s  res 2.06e-11  err 1.05e-12
+                   inner GMRES iterations: 18 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 44  default  run 1: exit 0, wall 47.917610890 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.047 s  solve   40.797 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.052 s  solve    3.295 s  res -nan  err inf
+                   inner GMRES iterations: 217 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 44  default  run 2: exit 0, wall 47.905821255 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.046 s  solve   40.822 s  res 1.36e+00  err 9.32e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.052 s  solve    3.315 s  res -nan  err inf
+                   inner GMRES iterations: 217 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 4.917963734 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.198 s  solve    0.631 s  res 6.08e-10  err 5.77e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.202 s  solve    0.303 s  res 2.00e-11  err 1.10e-12
+                   inner GMRES iterations: 9 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t49ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 4.948650236 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   0.197 s  solve    0.627 s  res 6.08e-10  err 5.77e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.206 s  solve    0.303 s  res 2.00e-11  err 1.10e-12
+                   inner GMRES iterations: 9 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_t5ms_nr44_L2 #####
+sys_toroidal_CQ_t5ms_nr44_L2  n = 1  default  run 1: exit 0, wall 159.639175469 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.928 s  solve  131.353 s  res 1.08e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.856 s  solve   23.660 s  res -nan  err inf
+                   inner GMRES iterations: 1693 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 1  default  run 2: exit 0, wall 158.826163824 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.914 s  solve  131.172 s  res 1.08e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.855 s  solve   23.520 s  res -nan  err inf
+                   inner GMRES iterations: 1693 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 1  euclid  run 1: exit 0, wall 30.429358736 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   7.408 s  solve    8.528 s  res 4.78e-10  err 6.56e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.285 s  solve    4.722 s  res 4.07e-11  err 0.00e+00
+                   inner GMRES iterations: 404 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 1  euclid  run 2: exit 0, wall 30.334473635 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   7.378 s  solve    8.483 s  res 4.78e-10  err 6.56e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.210 s  solve    4.696 s  res 4.07e-11  err 0.00e+00
+                   inner GMRES iterations: 404 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 2  default  run 1: exit 0, wall 150.937860666 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   400  DIVERGED  setup   0.482 s  solve  132.238 s  res 2.68e+01  err 9.96e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.466 s  solve   14.260 s  res -nan  err inf
+                   inner GMRES iterations: 1013 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 2  default  run 2: exit 0, wall 151.000178312 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   400  DIVERGED  setup   0.485 s  solve  132.315 s  res 2.68e+01  err 9.96e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.451 s  solve   14.276 s  res -nan  err inf
+                   inner GMRES iterations: 1013 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 2  euclid  run 1: exit 0, wall 17.868750508 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   3.786 s  solve    4.380 s  res 4.50e-10  err 6.54e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.667 s  solve    2.458 s  res 4.06e-11  err 5.16e-13
+                   inner GMRES iterations: 206 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 2  euclid  run 2: exit 0, wall 17.930289656 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   3.797 s  solve    4.434 s  res 4.50e-10  err 6.54e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.668 s  solve    2.475 s  res 4.06e-11  err 5.16e-13
+                   inner GMRES iterations: 206 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 4  default  run 1: exit 0, wall 47.857755159 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.246 s  solve   34.983 s  res 1.16e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.258 s  solve    9.005 s  res -nan  err inf
+                   inner GMRES iterations: 620 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 4  default  run 2: exit 0, wall 47.741513909 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.250 s  solve   34.806 s  res 1.16e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.256 s  solve    9.049 s  res -nan  err inf
+                   inner GMRES iterations: 620 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.914087569 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   1.926 s  solve    2.352 s  res 4.46e-10  err 6.55e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.894 s  solve    1.331 s  res 4.11e-11  err 5.15e-13
+                   inner GMRES iterations: 107 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.899571710 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   1.918 s  solve    2.370 s  res 4.46e-10  err 6.55e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.876 s  solve    1.343 s  res 4.11e-11  err 5.15e-13
+                   inner GMRES iterations: 107 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 11  default  run 1: exit 0, wall 28.355476266 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.104 s  solve   17.162 s  res 6.29e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.112 s  solve    7.941 s  res -nan  err inf
+                   inner GMRES iterations: 533 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 11  default  run 2: exit 0, wall 28.364680816 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.106 s  solve   17.213 s  res 6.29e+01  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.113 s  solve    7.917 s  res -nan  err inf
+                   inner GMRES iterations: 533 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 11  euclid  run 1: exit 0, wall 6.092861754 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.727 s  solve    1.086 s  res 4.50e-10  err 6.58e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.715 s  solve    0.553 s  res 3.98e-11  err 5.10e-13
+                   inner GMRES iterations: 41 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 11  euclid  run 2: exit 0, wall 6.103313393 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.725 s  solve    1.091 s  res 4.50e-10  err 6.58e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.709 s  solve    0.574 s  res 3.98e-11  err 5.10e-13
+                   inner GMRES iterations: 41 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 22  default  run 1: exit 0, wall 19.729551761 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.073 s  solve   11.749 s  res 4.60e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.079 s  solve    4.742 s  res -nan  err inf
+                   inner GMRES iterations: 309 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 22  default  run 2: exit 0, wall 19.620780939 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.072 s  solve   11.728 s  res 4.60e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.079 s  solve    4.674 s  res -nan  err inf
+                   inner GMRES iterations: 309 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 22  euclid  run 1: exit 0, wall 5.135420571 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.381 s  solve    0.845 s  res 4.28e-10  err 6.60e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.382 s  solve    0.419 s  res 4.02e-11  err 5.05e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 22  euclid  run 2: exit 0, wall 5.118484738 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.386 s  solve    0.850 s  res 4.28e-10  err 6.60e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.377 s  solve    0.421 s  res 4.02e-11  err 5.05e-13
+                   inner GMRES iterations: 21 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 44  default  run 1: exit 0, wall 16.984948367 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.050 s  solve    8.422 s  res 1.35e+02  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.055 s  solve    4.693 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 44  default  run 2: exit 0, wall 16.793864750 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.050 s  solve    8.427 s  res 1.35e+02  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.055 s  solve    4.649 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 44  euclid  run 1: exit 0, wall 5.081097394 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.211 s  solve    0.688 s  res 4.47e-10  err 6.58e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.214 s  solve    0.345 s  res 4.14e-11  err 5.57e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_t5ms_nr44_L2  n = 44  euclid  run 2: exit 0, wall 5.057071927 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    20  converged setup   0.212 s  solve    0.689 s  res 4.47e-10  err 6.58e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.210 s  solve    0.347 s  res 4.14e-11  err 5.57e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_CQ_tf_nr44_L2 #####
+sys_toroidal_CQ_tf_nr44_L2  n = 1  default  run 1: exit 0, wall 91.488974314 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.864 s  solve   65.597 s  res 3.84e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.796 s  solve   21.749 s  res -nan  err inf
+                   inner GMRES iterations: 1552 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 1  default  run 2: exit 0, wall 91.319423841 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.829 s  solve   65.641 s  res 3.84e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.783 s  solve   21.722 s  res -nan  err inf
+                   inner GMRES iterations: 1552 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 1  euclid  run 1: exit 0, wall 28.112862989 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.042 s  solve    7.470 s  res 3.05e-09  err 4.85e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   6.816 s  solve    4.329 s  res 1.78e-11  err 0.00e+00
+                   inner GMRES iterations: 396 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 1  euclid  run 2: exit 0, wall 28.315633827 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    19  converged setup   7.095 s  solve    7.510 s  res 3.05e-09  err 4.85e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   6.924 s  solve    4.309 s  res 1.78e-11  err 0.00e+00
+                   inner GMRES iterations: 396 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 2  default  run 1: exit 0, wall 51.512238440 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.426 s  solve   33.114 s  res 2.80e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.405 s  solve   14.084 s  res -nan  err inf
+                   inner GMRES iterations: 993 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 2  default  run 2: exit 0, wall 51.459184003 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.436 s  solve   33.101 s  res 2.80e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.408 s  solve   14.033 s  res -nan  err inf
+                   inner GMRES iterations: 993 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 2  euclid  run 1: exit 0, wall 16.629758720 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   3.632 s  solve    3.733 s  res 3.72e-09  err 2.84e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.500 s  solve    2.215 s  res 1.82e-11  err 1.06e-14
+                   inner GMRES iterations: 198 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 2  euclid  run 2: exit 0, wall 16.547788472 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   3.540 s  solve    3.761 s  res 3.72e-09  err 2.84e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.442 s  solve    2.230 s  res 1.82e-11  err 1.06e-14
+                   inner GMRES iterations: 198 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 4  default  run 1: exit 0, wall 33.745373803 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.219 s  solve   17.308 s  res 1.54e+00  err 9.99e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.228 s  solve   12.609 s  res -nan  err inf
+                   inner GMRES iterations: 874 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 4  default  run 2: exit 0, wall 33.811844912 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.221 s  solve   17.309 s  res 1.54e+00  err 9.99e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.226 s  solve   12.671 s  res -nan  err inf
+                   inner GMRES iterations: 874 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 4  euclid  run 1: exit 0, wall 10.145999568 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   1.782 s  solve    1.968 s  res 2.74e-09  err 5.12e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.783 s  solve    1.181 s  res 1.79e-11  err 7.72e-13
+                   inner GMRES iterations: 99 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 4  euclid  run 2: exit 0, wall 10.157286456 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   1.811 s  solve    1.969 s  res 2.74e-09  err 5.12e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.747 s  solve    1.179 s  res 1.79e-11  err 7.72e-13
+                   inner GMRES iterations: 99 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 11  default  run 1: exit 0, wall 17.046909954 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.099 s  solve    8.497 s  res 3.04e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.100 s  solve    5.375 s  res -nan  err inf
+                   inner GMRES iterations: 353 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 11  default  run 2: exit 0, wall 17.003688337 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.095 s  solve    8.532 s  res 3.04e+00  err 1.00e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.102 s  solve    5.316 s  res -nan  err inf
+                   inner GMRES iterations: 353 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.816563400 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.681 s  solve    0.917 s  res 2.66e-09  err 2.78e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.673 s  solve    0.497 s  res 1.82e-11  err 7.89e-13
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 11  euclid  run 2: exit 0, wall 5.743168623 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.674 s  solve    0.918 s  res 2.66e-09  err 2.78e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.662 s  solve    0.486 s  res 1.82e-11  err 7.89e-13
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 22  default  run 1: exit 0, wall 13.834872754 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.068 s  solve    5.835 s  res 2.94e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.074 s  solve    4.730 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 22  default  run 2: exit 0, wall 13.690704203 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.067 s  solve    5.817 s  res 2.94e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.074 s  solve    4.689 s  res -nan  err inf
+                   inner GMRES iterations: 300 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 22  euclid  run 1: exit 0, wall 18.078804722 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.360 s  solve    0.721 s  res 2.74e-09  err 1.94e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.363 s  solve    0.374 s  res 1.75e-11  err 8.48e-13
+                   inner GMRES iterations: 18 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 22  euclid  run 2: exit 0, wall 8.948240970 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.361 s  solve    0.735 s  res 2.74e-09  err 1.94e-10
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.372 s  solve    0.376 s  res 1.75e-11  err 8.48e-13
+                   inner GMRES iterations: 18 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 44  default  run 1: exit 0, wall 15.134016626 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.046 s  solve    8.215 s  res 3.14e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.052 s  solve    3.134 s  res -nan  err inf
+                   inner GMRES iterations: 200 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 44  default  run 2: exit 0, wall 17.901306105 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.047 s  solve    8.211 s  res 3.14e+00  err 1.01e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.053 s  solve    3.145 s  res -nan  err inf
+                   inner GMRES iterations: 200 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 44  euclid  run 1: exit 0, wall 5.182549757 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.198 s  solve    0.594 s  res 3.79e-09  err 6.49e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.199 s  solve    0.303 s  res 1.80e-11  err 7.36e-13
+                   inner GMRES iterations: 9 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_CQ_tf_nr44_L2  n = 44  euclid  run 2: exit 0, wall 4.941060319 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its    18  converged setup   0.199 s  solve    0.594 s  res 3.79e-09  err 6.49e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.202 s  solve    0.304 s  res 1.80e-11  err 7.36e-13
+                   inner GMRES iterations: 9 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_injection_t0_nr44_L2 #####
+sys_toroidal_injection_t0_nr44_L2  n = 1  default  run 1: exit 0, wall 84.126072927 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.878 s  solve   65.050 s  res 5.55e+01  err 4.17e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.817 s  solve   14.917 s  res -nan  err inf
+                   inner GMRES iterations: 1089 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 1  default  run 2: exit 0, wall 84.059450268 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.852 s  solve   65.068 s  res 5.55e+01  err 4.17e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.808 s  solve   15.014 s  res -nan  err inf
+                   inner GMRES iterations: 1089 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 1  euclid  run 1: exit 0, wall 23.261976105 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   7.073 s  solve    2.529 s  res 4.41e-12  err 3.87e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   6.856 s  solve    4.356 s  res 3.29e-12  err 0.00e+00
+                   inner GMRES iterations: 360 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 1  euclid  run 2: exit 0, wall 23.304856862 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   7.099 s  solve    2.543 s  res 4.41e-12  err 3.87e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   6.862 s  solve    4.313 s  res 3.29e-12  err 0.00e+00
+                   inner GMRES iterations: 360 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 2  default  run 1: exit 0, wall 44.749298684 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.436 s  solve   32.731 s  res 3.93e+01  err 2.99e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.428 s  solve    7.686 s  res -nan  err inf
+                   inner GMRES iterations: 563 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 2  default  run 2: exit 0, wall 44.767424499 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.440 s  solve   32.710 s  res 3.93e+01  err 2.99e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.421 s  solve    7.716 s  res -nan  err inf
+                   inner GMRES iterations: 563 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 2  euclid  run 1: exit 0, wall 14.109065821 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   3.545 s  solve    1.288 s  res 4.48e-12  err 3.85e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   3.468 s  solve    2.251 s  res 3.48e-12  err 3.44e-15
+                   inner GMRES iterations: 180 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 2  euclid  run 2: exit 0, wall 14.130073438 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   3.519 s  solve    1.301 s  res 4.48e-12  err 3.85e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   3.471 s  solve    2.250 s  res 3.48e-12  err 3.44e-15
+                   inner GMRES iterations: 180 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 4  default  run 1: exit 0, wall 26.988369110 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.221 s  solve   17.067 s  res 5.94e+01  err 8.48e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.231 s  solve    6.100 s  res -nan  err inf
+                   inner GMRES iterations: 436 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 4  default  run 2: exit 0, wall 27.071432517 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   100  DIVERGED  setup   0.224 s  solve   17.138 s  res 5.94e+01  err 8.48e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.231 s  solve    6.105 s  res -nan  err inf
+                   inner GMRES iterations: 436 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 4  euclid  run 1: exit 0, wall 9.388487162 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   1.815 s  solve    0.732 s  res 4.77e-12  err 4.36e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   1.796 s  solve    1.320 s  res 3.39e-12  err 5.81e-14
+                   inner GMRES iterations: 92 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 4  euclid  run 2: exit 0, wall 9.360703804 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   1.824 s  solve    0.723 s  res 4.77e-12  err 4.36e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   1.806 s  solve    1.302 s  res 3.39e-12  err 5.81e-14
+                   inner GMRES iterations: 92 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 11  default  run 1: exit 0, wall 24.711297332 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.096 s  solve   16.759 s  res 4.39e+01  err 7.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.104 s  solve    4.728 s  res -nan  err inf
+                   inner GMRES iterations: 331 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 11  default  run 2: exit 0, wall 24.785342987 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.097 s  solve   16.820 s  res 4.39e+01  err 7.59e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.104 s  solve    4.730 s  res -nan  err inf
+                   inner GMRES iterations: 331 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 11  euclid  run 1: exit 0, wall 5.142491276 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.667 s  solve    0.307 s  res 4.61e-12  err 3.99e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.657 s  solve    0.508 s  res 3.40e-12  err 6.06e-14
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 11  euclid  run 2: exit 0, wall 5.359059595 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.676 s  solve    0.306 s  res 4.61e-12  err 3.99e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.659 s  solve    0.526 s  res 3.40e-12  err 6.06e-14
+                   inner GMRES iterations: 36 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 22  default  run 1: exit 0, wall 17.833965653 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.068 s  solve   11.534 s  res 1.27e+02  err 1.32e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.075 s  solve    3.091 s  res -nan  err inf
+                   inner GMRES iterations: 213 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 22  default  run 2: exit 0, wall 17.858082597 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.068 s  solve   11.535 s  res 1.27e+02  err 1.32e+00
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.075 s  solve    3.082 s  res -nan  err inf
+                   inner GMRES iterations: 213 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 22  euclid  run 1: exit 0, wall 4.408250037 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.353 s  solve    0.237 s  res 4.17e-12  err 3.65e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.360 s  solve    0.402 s  res 3.12e-12  err 4.63e-14
+                   inner GMRES iterations: 20 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 22  euclid  run 2: exit 0, wall 4.404620503 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.355 s  solve    0.238 s  res 4.17e-12  err 3.65e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.355 s  solve    0.411 s  res 3.12e-12  err 4.63e-14
+                   inner GMRES iterations: 20 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 44  default  run 1: exit 0, wall 15.041960387 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.047 s  solve    8.184 s  res 6.22e+01  err 5.12e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.052 s  solve    3.036 s  res -nan  err inf
+                   inner GMRES iterations: 200 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 44  default  run 2: exit 0, wall 14.909786438 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   200  DIVERGED  setup   0.046 s  solve    8.164 s  res 6.22e+01  err 5.12e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.052 s  solve    3.041 s  res -nan  err inf
+                   inner GMRES iterations: 200 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 44  euclid  run 1: exit 0, wall 4.518247054 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.199 s  solve    0.201 s  res 4.08e-12  err 3.82e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.204 s  solve    0.330 s  res 3.19e-12  err 4.49e-14
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_t0_nr44_L2  n = 44  euclid  run 2: exit 0, wall 4.532446245 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its     6  converged setup   0.195 s  solve    0.202 s  res 4.08e-12  err 3.82e-13
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     4  converged setup   0.200 s  solve    0.332 s  res 3.19e-12  err 4.49e-14
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+##### sys_toroidal_injection_tf_nr44_L2 #####
+sys_toroidal_injection_tf_nr44_L2  n = 1  default  run 1: exit 0, wall 681.217446171 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.907 s  solve  658.876 s  res 9.51e+00  err 7.09e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   1.413 s  solve   13.886 s  res -nan  err inf
+                   inner GMRES iterations: 1026 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 1  default  run 2: exit 0, wall 677.997290670 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.914 s  solve  658.269 s  res 9.51e+00  err 7.09e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.862 s  solve   13.874 s  res -nan  err inf
+                   inner GMRES iterations: 1026 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 1  euclid  run 1: exit 0, wall 78.319113708 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   116  converged setup   7.450 s  solve   56.122 s  res 4.14e-10  err 5.35e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.127 s  solve    4.757 s  res 4.55e-11  err 0.00e+00
+                   inner GMRES iterations: 425 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 1  euclid  run 2: exit 0, wall 77.667377192 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   116  converged setup   7.341 s  solve   55.946 s  res 4.14e-10  err 5.35e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   7.169 s  solve    4.733 s  res 4.55e-11  err 0.00e+00
+                   inner GMRES iterations: 425 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 2  default  run 1: exit 0, wall 345.080287220 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.454 s  solve  331.343 s  res 9.99e+00  err 7.02e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.431 s  solve    9.329 s  res -nan  err inf
+                   inner GMRES iterations: 671 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 2  default  run 2: exit 0, wall 344.593489140 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.460 s  solve  330.801 s  res 9.99e+00  err 7.02e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.444 s  solve    9.355 s  res -nan  err inf
+                   inner GMRES iterations: 671 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 2  euclid  run 1: exit 0, wall 41.346848992 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   115  converged setup   3.738 s  solve   27.847 s  res 4.61e-10  err 7.83e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.603 s  solve    2.507 s  res 4.37e-11  err 3.37e-13
+                   inner GMRES iterations: 222 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 2  euclid  run 2: exit 0, wall 41.362528759 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   115  converged setup   3.739 s  solve   27.989 s  res 4.61e-10  err 7.83e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   3.589 s  solve    2.488 s  res 4.37e-11  err 3.37e-13
+                   inner GMRES iterations: 222 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 4  default  run 1: exit 0, wall 183.722815113 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.233 s  solve  172.685 s  res 9.86e+00  err 7.02e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.242 s  solve    7.200 s  res -nan  err inf
+                   inner GMRES iterations: 508 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 4  default  run 2: exit 0, wall 183.864334375 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.237 s  solve  172.815 s  res 9.86e+00  err 7.02e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.242 s  solve    7.192 s  res -nan  err inf
+                   inner GMRES iterations: 508 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 4  euclid  run 1: exit 0, wall 23.614749712 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   114  converged setup   1.891 s  solve   15.102 s  res 4.36e-10  err 9.08e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.825 s  solve    1.368 s  res 4.58e-11  err 4.13e-13
+                   inner GMRES iterations: 114 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 4  euclid  run 2: exit 0, wall 23.359321716 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   114  converged setup   1.848 s  solve   14.953 s  res 4.36e-10  err 9.08e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   1.803 s  solve    1.335 s  res 4.58e-11  err 4.13e-13
+                   inner GMRES iterations: 114 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 11  default  run 1: exit 0, wall 92.768753782 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.100 s  solve   85.317 s  res 9.76e+00  err 7.03e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.107 s  solve    4.259 s  res -nan  err inf
+                   inner GMRES iterations: 288 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 11  default  run 2: exit 0, wall 92.881567553 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.103 s  solve   85.431 s  res 9.76e+00  err 7.03e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.106 s  solve    4.243 s  res -nan  err inf
+                   inner GMRES iterations: 288 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 11  euclid  run 1: exit 0, wall 12.898929827 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.691 s  solve    7.961 s  res 8.30e-10  err 3.38e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.678 s  solve    0.547 s  res 4.63e-11  err 2.91e-13
+                   inner GMRES iterations: 42 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 11  euclid  run 2: exit 0, wall 13.003837103 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.705 s  solve    8.029 s  res 8.30e-10  err 3.38e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.684 s  solve    0.557 s  res 4.63e-11  err 2.91e-13
+                   inner GMRES iterations: 42 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 22  default  run 1: exit 0, wall 65.022316901 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.069 s  solve   58.010 s  res 1.04e+01  err 7.05e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.076 s  solve    3.729 s  res -nan  err inf
+                   inner GMRES iterations: 250 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 22  default  run 2: exit 0, wall 65.346473210 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.069 s  solve   58.352 s  res 1.04e+01  err 7.05e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.076 s  solve    3.761 s  res -nan  err inf
+                   inner GMRES iterations: 250 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 22  euclid  run 1: exit 0, wall 10.845098721 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.380 s  solve    6.611 s  res 5.42e-10  err 7.84e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.365 s  solve    0.441 s  res 4.49e-11  err 3.27e-13
+                   inner GMRES iterations: 24 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 22  euclid  run 2: exit 0, wall 10.853894830 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.367 s  solve    6.618 s  res 5.42e-10  err 7.84e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.368 s  solve    0.444 s  res 4.49e-11  err 3.27e-13
+                   inner GMRES iterations: 24 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 44  default  run 1: exit 0, wall 48.301262881 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.047 s  solve   41.136 s  res 1.05e+01  err 7.03e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.053 s  solve    3.331 s  res -nan  err inf
+                   inner GMRES iterations: 224 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 44  default  run 2: exit 0, wall 48.383619822 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its  1000  DIVERGED  setup   0.049 s  solve   41.292 s  res 1.05e+01  err 7.03e-01
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     0  DIVERGED  setup   0.054 s  solve    3.339 s  res -nan  err inf
+                   inner GMRES iterations: 224 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 44  euclid  run 1: exit 0, wall 9.770913560 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.203 s  solve    5.390 s  res 1.01e-09  err 9.32e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.200 s  solve    0.342 s  res 4.49e-11  err 3.05e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+sys_toroidal_injection_tf_nr44_L2  n = 44  euclid  run 2: exit 0, wall 9.740180969 s
+    diag         BJ(r,1/blk) AMG V-cyc / GMRES      its   113  converged setup   0.204 s  solve    5.379 s  res 1.01e-09  err 9.32e-11
+    diag         BJ(r,1/blk) GMRES+AMG / FGMRES     its     3  converged setup   0.199 s  solve    0.338 s  res 4.49e-11  err 3.05e-13
+                   inner GMRES iterations: 12 total over the blocks of the busiest rank (rtol 1.0e-06)
+
+CSV: /pitagora/home/userexternal/fvirgult/DREAM/build/iface/scaling_nr44_L2_diag_2922788/timings.csv

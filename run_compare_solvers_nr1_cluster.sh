@@ -142,8 +142,11 @@ run_snapshot() {
     fi
 
     local t0=$(date +%s)
-    srun --nodes=1 --ntasks=1 --cpus-per-task=1 --exact --cpu-bind=cores \
-         $TEST -solvers $SOLVERS $EXTRA > solvers.log 2>&1
+    # options through PETSC_OPTIONS: the test calls dream_initialize() without
+    # argc/argv, so PETSc never sees its command line
+    PETSC_OPTIONS="-solvers $SOLVERS $EXTRA" \
+        srun --nodes=1 --ntasks=1 --cpus-per-task=1 --exact --cpu-bind=cores \
+             $TEST > solvers.log 2>&1
     local code=$?
     local t1=$(date +%s)
 

@@ -1,0 +1,99 @@
+# Nr = 44, L2, analytic toroidal geometry (trapping BC) + radial transport
+# (kinetic_snapshot_toroidal.py defaults: dB/B = 1e-4, A_r = 10 E), serial,
+# iface/TestKineticSolversSerial.cpp on the step-1 system dumped by dreami.
+# Settings: NR=44 LEVEL=2 examples/kinetic_snapshot_toroidal.py (27 Nov 2026).
+#
+# Part 1: Pitagora job 2922194 (cancelled after 2 snapshots), all 6 solvers:
+#   -solvers was not passed to the test (dream_initialize() without argv), so
+#   PETSc's own LU ran too and failed (residual 1) after ~450 s.
+# Part 2: job 2922787, the other 7 snapshots, iterative solvers only
+#   (run_compare_solvers_nr1_cluster.sh NR=44, options via PETSC_OPTIONS).
+
+# ---- part 1, job 2922194 ----
+Nr = 44, LEVEL = 2, solvers bjamgeu,bjamg,bjilu,amg,ilu     (job 2922194)
+=== CQ_t10ms   (dream_settings_toroidal_CQ_t10ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.504 s  solve    4.664 s  total   12.168 s  res 3.82e-11  err 1.35e-11
+                                           inner GMRES iterations: 401 total, 10 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   100  DIVERGED  setup    0.790 s  solve   66.328 s  total   67.117 s  res 1.35e+00  err 6.39e-01
+                                           reason: DIVERGED_BREAKDOWN
+BJ(r) + ILU + GMRES                      its   133  converged setup    0.447 s  solve   40.747 s  total   41.194 s  res 1.01e-10  err 1.68e-10
+AMG + GMRES                              its   217  converged setup    0.824 s  solve  147.079 s  total  147.903 s  res 9.71e-11  err 5.64e-11
+ILU + GMRES                              its   136  converged setup    0.317 s  solve   41.651 s  total   41.968 s  res 6.80e-11  err 1.41e-10
+LU (direct, petsc)                       its     0  DIVERGED  setup  229.138 s  solve  221.514 s  total  450.652 s  res 1.00e+00  err 1.00e+00
+                                           reason: CONVERGED_ITERATING
+=== CQ_t20ms   (dream_settings_toroidal_CQ_t20ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.703 s  solve    4.688 s  total   12.391 s  res 3.63e-11  err 1.24e-11
+                                           inner GMRES iterations: 402 total, 10 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   182  converged setup    0.742 s  solve  118.363 s  total  119.105 s  res 9.10e-11  err 8.74e-11
+BJ(r) + ILU + GMRES                      its   135  converged setup    0.415 s  solve   41.232 s  total   41.647 s  res 7.49e-11  err 1.54e-10
+AMG + GMRES                              its   267  converged setup    0.835 s  solve  178.016 s  total  178.850 s  res 8.74e-11  err 5.38e-11
+ILU + GMRES                              its   136  converged setup    0.312 s  solve   41.200 s  total   41.512 s  res 7.46e-11  err 9.23e-11
+LU (direct, petsc)                       its     0  DIVERGED  setup  222.096 s  solve  221.446 s  total  443.543 s  res 1.00e+00  err 1.00e+00
+                                           reason: CONVERGED_ITERATING
+
+# ---- part 2, job 2922787 ----
+Nr = 44, LEVEL = 2, solvers bjamgeu,bjamg,bjilu,amg,ilu     (job 2922787)
+=== CQ_t29ms   (dream_settings_toroidal_CQ_t29ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.681 s  solve    4.753 s  total   12.434 s  res 3.40e-11  err 1.11e-11
+                                           inner GMRES iterations: 403 total, 11 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its  1000  DIVERGED  setup    0.741 s  solve  657.467 s  total  658.208 s  res 1.15e-04  err 9.03e-05
+                                           reason: DIVERGED_ITS
+BJ(r) + ILU + GMRES                      its   134  converged setup    0.475 s  solve   41.111 s  total   41.586 s  res 8.64e-11  err 1.34e-10
+AMG + GMRES                              its   166  converged setup    0.850 s  solve  110.043 s  total  110.893 s  res 8.53e-11  err 5.96e-11
+ILU + GMRES                              its   134  converged setup    0.314 s  solve   40.622 s  total   40.936 s  res 1.00e-10  err 1.43e-10
+=== CQ_t40ms   (dream_settings_toroidal_CQ_t40ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.466 s  solve    4.698 s  total   12.164 s  res 2.39e-11  err 3.70e-12
+                                           inner GMRES iterations: 405 total, 12 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   100  DIVERGED  setup    0.719 s  solve   66.264 s  total   66.982 s  res 1.88e+00  err 7.82e-01
+                                           reason: DIVERGED_BREAKDOWN
+BJ(r) + ILU + GMRES                      its   136  converged setup    0.407 s  solve   41.698 s  total   42.105 s  res 8.39e-11  err 3.46e-10
+AMG + GMRES                              its   569  converged setup    0.788 s  solve  380.229 s  total  381.017 s  res 1.54e-10  err 1.82e-10
+ILU + GMRES                              its   136  converged setup    0.314 s  solve   41.282 s  total   41.596 s  res 9.69e-11  err 4.23e-10
+=== CQ_t49ms   (dream_settings_toroidal_CQ_t49ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.176 s  solve    4.528 s  total   11.704 s  res 1.93e-11  err 5.51e-12
+                                           inner GMRES iterations: 401 total, 10 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   100  DIVERGED  setup    0.687 s  solve   66.311 s  total   66.998 s  res 5.87e-01  err 8.52e-01
+                                           reason: DIVERGED_BREAKDOWN
+BJ(r) + ILU + GMRES                      its   172  converged setup    0.405 s  solve   53.657 s  total   54.062 s  res 6.17e-10  err 2.88e-09
+AMG + GMRES                              its   100  DIVERGED  setup    0.757 s  solve   67.952 s  total   68.709 s  res 5.82e-01  err 2.92e-01
+                                           reason: DIVERGED_BREAKDOWN
+ILU + GMRES                              its   212  converged setup    0.310 s  solve   67.811 s  total   68.121 s  res 9.34e-11  err 2.02e-10
+=== CQ_t5ms   (dream_settings_toroidal_CQ_t5ms_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.544 s  solve    4.784 s  total   12.329 s  res 3.85e-11  err 1.43e-11
+                                           inner GMRES iterations: 404 total, 12 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   470  converged setup    0.735 s  solve  306.413 s  total  307.147 s  res 9.82e-11  err 5.37e-11
+BJ(r) + ILU + GMRES                      its   133  converged setup    0.414 s  solve   40.336 s  total   40.749 s  res 7.06e-11  err 1.06e-10
+AMG + GMRES                              its   182  converged setup    0.828 s  solve  120.874 s  total  121.701 s  res 4.73e-10  err 2.36e-10
+ILU + GMRES                              its   133  converged setup    0.310 s  solve   40.400 s  total   40.710 s  res 9.32e-11  err 1.59e-10
+=== CQ_tf   (dream_settings_toroidal_CQ_tf_nr44_dt1e-07_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     2  converged setup    7.244 s  solve    3.008 s  total   10.251 s  res 2.68e-11  err 8.21e-11
+                                           inner GMRES iterations: 269 total, 7 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   545  converged setup    0.656 s  solve  353.886 s  total  354.542 s  res 6.36e-11  err 6.50e-11
+BJ(r) + ILU + GMRES                      its   146  converged setup    0.409 s  solve   44.098 s  total   44.508 s  res 2.62e-10  err 1.64e-09
+AMG + GMRES                              its   100  DIVERGED  setup    0.701 s  solve   67.090 s  total   67.791 s  res 5.37e-01  err 8.26e-01
+                                           reason: DIVERGED_BREAKDOWN
+ILU + GMRES                              its   216  converged setup    0.314 s  solve   68.218 s  total   68.532 s  res 6.88e-11  err 4.20e-10
+=== injection_t0   (dream_settings_toroidal_injection_t0_nr44_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    6.994 s  solve    9.897 s  total   16.892 s  res 3.00e-11  err 2.23e-11
+                                           inner GMRES iterations: 1065 total, 33 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its    38  converged setup    0.663 s  solve   22.183 s  total   22.846 s  res 6.49e-10  err 6.02e-10
+BJ(r) + ILU + GMRES                      its    20  converged setup    0.407 s  solve    4.639 s  total    5.046 s  res 3.85e-11  err 2.25e-11
+AMG + GMRES                              its    27  converged setup    0.718 s  solve   15.916 s  total   16.634 s  res 5.73e-11  err 1.24e-11
+ILU + GMRES                              its    20  converged setup    0.309 s  solve    4.658 s  total    4.967 s  res 3.85e-11  err 2.26e-11
+=== injection_tf   (dream_settings_toroidal_injection_tf_nr44_L2.h5)
+Matrix petsc_mat_np1_step1_iter1: full system 6688000 x 6688000, kinetic block 6688000 x 6688000 (Nhot 1408000, Nre 5280000), nnz 43148224
+BJ(r) + [GMRES+AMG/Euclid(1)] + FGMRES   its     3  converged setup    7.411 s  solve    4.880 s  total   12.290 s  res 4.42e-11  err 1.60e-12
+                                           inner GMRES iterations: 424 total, 12 on the worst radius (rtol 1.0e-06)
+BJ(r) + AMG + GMRES                      its   179  converged setup    0.718 s  solve  117.185 s  total  117.904 s  res 7.73e-11  err 3.60e-11
+BJ(r) + ILU + GMRES                      its   111  converged setup    0.402 s  solve   35.261 s  total   35.662 s  res 9.70e-11  err 9.67e-11
+AMG + GMRES                              its   100  DIVERGED  setup    0.805 s  solve   68.979 s  total   69.784 s  res 2.93e+00  err 1.19e+00
+                                           reason: DIVERGED_BREAKDOWN
+ILU + GMRES                              its   114  converged setup    0.313 s  solve   35.720 s  total   36.033 s  res 8.76e-11  err 5.20e-11
