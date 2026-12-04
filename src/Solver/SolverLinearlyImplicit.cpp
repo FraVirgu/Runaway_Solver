@@ -394,8 +394,34 @@ void SolverLinearlyImplicit::Solve(const real_t t, const real_t dt)
         // Undo the scaling on the solution
         this->Unscale(petsc_S);
 
-        // // Store solution
-        unknowns->Store(this->nontrivial_unknowns, petsc_S);
+        // Store solution. Only on save steps (gatherSolution) is the whole
+        // solution gathered on every rank, for the output. Otherwise each
+        // rank copies only the rows it owns, without communication: the
+        // next step only reads those (transient term: GetDataPreviousLocal;
+        // rebuild and assembly: owned rows), so the other rows may be stale.
+        if (this->gatherSolution)
+            unknowns->Store(this->nontrivial_unknowns, petsc_S);
+        else
+        {
+            PetscInt rstart, rend;
+            VecGetOwnershipRange(petsc_S, &rstart, &rend);
+            const PetscScalar *x;
+            VecGetArrayRead(petsc_S, &x);
+
+            // the unknowns lie one after the other in petsc_S (f_hot, f_re)
+            PetscInt offset = 0;
+            for (len_t id : this->nontrivial_unknowns)
+            {
+                const PetscInt N = (PetscInt)unknowns->GetUnknown(id)->NumberOfElements();
+                const PetscInt lo = std::max(rstart, offset);
+                const PetscInt hi = std::min(rend, offset + N);
+                real_t *data = unknowns->GetUnknownData(id);
+                for (PetscInt i = lo; i < hi; i++)
+                    data[i - offset] = x[i - rstart];
+                offset += N;
+            }
+            VecRestoreArrayRead(petsc_S, &x);
+        }
 
         // // Call external iterator (if enabled)
         // if (this->extiter != nullptr)
@@ -416,9 +442,10 @@ void SolverLinearlyImplicit::Solve(const real_t t, const real_t dt)
     }
     PetscMPIInt normRank;
     MPI_Comm_rank(PETSC_COMM_WORLD, &normRank);
-    if (logNorm && normRank == 0)
+    if (logNorm && normRank == 0 && this->gatherSolution)
     {
-        // (after Store() the whole solution is on every rank)
+        // (only on save steps: then Store() has gathered the whole
+        // solution on every rank)
         for (len_t id : this->nontrivial_unknowns)
         {
             FVM::UnknownQuantity *uq = unknowns->GetUnknown(id);

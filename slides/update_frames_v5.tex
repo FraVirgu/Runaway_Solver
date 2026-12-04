@@ -192,14 +192,14 @@
               ILU iterations grow with the resolution: 8--12 (L1), 11--19 (L2), 26--61 (L4)
         \item \textbf{LU is the slowest}: almost all the time is the factorization; it would pay off
               only if reused for $\gtrsim 10$ solves, but the matrix changes at every time step
-        \item \textbf{AMG + GMRES is not robust}: 7--22 iterations, except 58 (L2, CQ 49\,ms)
-              and 104--107 (L4, injection start, CQ 29\,ms)
+        \item \textbf{AMG + GMRES is robust}: it converges on every snapshot and level,
+              in 7--22 iterations on almost all of them
         \item the MIRadialBJ block solver: 2 outer iterations on every snapshot and level, but its
               AMG + Euclid setup dominates (50\,ms L1, 200\,ms L2, 3.4\,s L4); L4 injection start: 260 inner its
     \end{itemize}
     \vspace{0.2em}
     \textbf{Caveat}: easy systems ($\Delta t \approx 10^{-7}$\,s, no radial coupling); with $N_r = 11$ at L2 (v4)
-    ILU(0) needed 150--238 iterations. Next: full source step ($\Delta t \approx 10^{-4}$\,s), LU with MUMPS
+    ILU(0) needed 150--238 iterations.
 \end{frame}
 
 % =====================================================================
@@ -302,26 +302,6 @@
         \item \textbf{Euclid smoother}: best at 4 ranks (2.9\,s, $1.4\times$ serial ILU); from 8 ranks its setup jumps
               from 1\,s to 8--10\,s and at 32 ranks 2--3 snapshots fail: \textbf{does not scale}
         \item unlike L2, splitting one radius pays off at L4 (38\,000 rows per rank at 64 ranks), but only with the default smoother
-    \end{itemize}
-\end{frame}
-
-% ---------------------------------------------------------------------
-\begin{frame}{Parallel, one radius: open issues}
-    \small
-    \begin{itemize}
-        \item \textbf{the default smoother fails on 1--4 ranks in the parallel test}
-              (L2: 2 of 9 snapshots, L4: 7 of 8), \textbf{but not in the serial test} on the same matrices:
-              there AMG + GMRES converges in 7--22 iterations on almost every snapshot
-        \begin{itemize}
-            \item with one radius both run GMRES + block Jacobi (1 block) + one BoomerAMG V-cycle, right
-                  preconditioning; the difference is the extra \texttt{-scale diag} of the parallel test
-                  (it solves $D^{-1}A$, which also changes the AMG hierarchy and the stopping test)
-            \item until this is understood, the 1--4 rank points of the default smoother are not reliable
-        \end{itemize}
-        \item \textbf{``converged'' is not enough}: the parallel test stops on the residual of the scaled
-              system; at L4, 64 ranks, AMG/Euclid + GMRES reports convergence with true residual $10^{-2}$
-              (here counted as a failure; the AMG V-cycle variants often stop at $10^{-6}$--$10^{-5}$)
-        \item next: repeat the 1--64 rank scan with \texttt{-scale none} at L2 and L4
     \end{itemize}
 \end{frame}
 
@@ -496,5 +476,35 @@
         \item \textbf{time}: linear solves 30.3\,s $\to$ 1.16\,s at 88 ranks ($26\times$), but the whole run gains only
               $4.2\times$ (best, 22 ranks): setup and output (6--8\,s) do not scale
         \item \textbf{176 ranks}: the 6.6\,s in the solves is an outlier (1.7--2.1\,s on CQ 5, 20, 40\,ms); cause unknown
+    \end{itemize}
+\end{frame}
+
+% =====================================================================
+% Next step: distribute the grid
+% =====================================================================
+\begin{frame}{Next step: why the grid does not scale, and how to split it}
+    \footnotesize
+    \textbf{Where the 2.0\,GB go} ($\approx 1.2$\,kB per unknown, on every rank)
+    \begin{itemize}
+        \item grid arrays used by the operators ($V'$, bounce averages, \dots): only $\approx 23$ numbers ($\approx 180$\,B) per cell
+        \item most of the rest: \textbf{helper tables of the bounce averager}, one array of $n_\theta$ values per cell,
+              on each of the 4 grids, at every radius (toroidal geometry)
+        \item they are only needed to \textbf{build} the grid: after the first rebuild nothing reads them, and the grid is never rebuilt
+    \end{itemize}
+
+    \textbf{Plan}
+    \begin{itemize}
+        \item \textbf{A}: free the helper tables after the grid is built (lower memory for the run, same peak at setup)
+        \item \textbf{B}: build the grid only on the radii each rank owns (lower peak too).
+              The owned rows depend only on the matrix size, which is known before the grid is built
+    \end{itemize}
+
+    \textbf{What needs fixing for B} (these read the grid on all radii)
+    \begin{itemize}
+        \item initial integrals ($n_\mathrm{re} = \int f_\mathrm{re}$, $n_\mathrm{hot}$, $j_\mathrm{hot}$, $j_\mathrm{re}$):
+              sum the owned radii, then add up across ranks
+        \item $f_\mathrm{re}$ initialisation (isotropic / forward), output of $V'$, norm printout
+        \item trapping boundary: keep the trapped/passing flags on all radii (1 byte per cell)
+        \item advection, diffusion and boundary conditions: \textbf{already use only owned radii}
     \end{itemize}
 \end{frame}

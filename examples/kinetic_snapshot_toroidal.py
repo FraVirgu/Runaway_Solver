@@ -142,6 +142,8 @@ DT_TARGET  = float(os.environ.get('DT_TARGET', 1e-7))
 CQ_FULL_DT = os.environ.get('CQ_FULL_DT', '0') == '1'
 NT_CQ  = int(os.environ['NT_CQ']) if os.environ.get('NT_CQ') else None
 NT_INJ = int(os.environ.get('NT_INJ', 1))
+# Time steps saved to the output (default 1: only the last; 0: all of them)
+NSAVE  = int(os.environ.get('NSAVE', 1))
 
 # Geometry
 NR     = int(os.environ['NR']) if os.environ.get('NR') else None   # None: snapshot's
@@ -491,6 +493,9 @@ def make_settings(name, s, dt):
     tmax, nt, _ = time_stepping(name, dt)
     ds.timestep.setTmax(tmax)
     ds.timestep.setNt(nt)
+    # Time steps written to the output (0: all). With 1, only the last one:
+    # the solver then gathers the solution on every rank only on that step.
+    ds.timestep.setNumberOfSaveSteps(min(NSAVE, nt))
 
     ds.output.setTiming(stdout=True, file=True)
     return ds, r, n_re, T_cold

@@ -110,6 +110,12 @@ namespace DREAM
         // the right-hand side. Set by the kinetic-only initialisation.
         bool dropNonMatrixTerms = false;
 
+        // If true, the solution of the next Solve() is gathered on every
+        // rank (needed to save the step to the output). If false, every
+        // rank only updates the rows it owns: no communication. Set by
+        // EquationSystem before every step (true only on save steps).
+        bool gatherSolution = true;
+
         /*FVM::DurationTimer
             timerTot, timerCqh, timerREFluid, timerRebuildTerms;*/
         FVM::TimeKeeper *solver_timeKeeper;
@@ -126,6 +132,8 @@ namespace DREAM
             enum OptionConstants::linear_solver ls = OptionConstants::LINEAR_SOLVER_LU,
             enum OptionConstants::linear_solver bk = OptionConstants::LINEAR_SOLVER_NONE);
         virtual ~Solver();
+
+        void SetGatherSolution(const bool g) { this->gatherSolution = g; }
 
         void BuildJacobian(const real_t, const real_t, FVM::BlockMatrix *);
         void BuildMatrix(const real_t, const real_t, FVM::BlockMatrix *, real_t *);

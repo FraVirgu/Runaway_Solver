@@ -365,6 +365,9 @@ void EquationSystem::Solve()
         try
         {
             istep++;
+            // Gather the solution on every rank only if this step is saved
+            // (NextTime() has already advanced the step index)
+            solver->SetGatherSolution(timestepper->IsSaveStep());
             solver->Solve(tNext, dt);
 
             timestepper->ValidateStep();
