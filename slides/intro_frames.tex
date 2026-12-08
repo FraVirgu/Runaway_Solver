@@ -1,0 +1,108 @@
+% Introduction slides: the problem, the two grids, novelty, DREAM's time step.
+% Include with \input{intro_frames} before the result frames.
+
+% ---------------------------------------------------------------------
+\begin{frame}{The problem: kinetic equation for the electrons}
+    Bounce-averaged relativistic Fokker--Planck equation for $f(t, r, p, \xi)$:
+    \[
+        \frac{\partial f}{\partial t}
+        = \frac{1}{V'} \frac{\partial}{\partial z^m}
+          \left[ V' \left( -A^m f + D^{mn} \frac{\partial f}{\partial z^n} \right) \right],
+        \qquad z = (r, p, \xi)
+    \]
+    \begin{itemize}
+        \item advection: electric field $E$, collisional drag, synchrotron losses
+        \item diffusion: pitch-angle scattering, energy diffusion
+        \item radial transport: magnetic perturbation $\delta B/B$ (couples the radii)
+        \item background ($E$, $T$, $n$, ions) given by snapshots of a disruption
+    \end{itemize}
+    \vspace{0.5em}
+    \textbf{Difficulties}
+    \begin{itemize}
+        \item momentum from the thermal bulk ($p \sim 10^{-2}$) to runaways ($p \sim 300$)
+        \item advection-dominated, non-symmetric operator
+        \item implicit time stepping: a new matrix at every step
+        \item large: millions of unknowns ($6.7$\,M at $N_r = 44$, L2)
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Two grids, two different problems}
+    \begin{center}
+    \begin{tabular}{l|c|c}
+        \hline
+        & $f_\mathrm{hot}$ & $f_\mathrm{re}$ \\
+        \hline
+        momentum   & $0 \leq p \leq 2.5$ & $2.5 \leq p \leq 300.5$ \\
+        grid       & many $p$, few $\xi$ & few $p$, many $\xi$ \\
+        L2, one radius & $500 \times 64$ & $300 \times 400$ \\
+        physics    & Maxwellian bulk, collisions & beam along $\xi \approx 1$, $E$ field \\
+        operator   & diffusion-dominated & advection-dominated \\
+        \hline
+    \end{tabular}
+    \end{center}
+    \vspace{0.5em}
+    \begin{itemize}
+        \item coupled at $p = 2.5$: the flux leaving $f_\mathrm{hot}$ enters $f_\mathrm{re}$
+        \item one matrix with two very different blocks
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Novelty}
+    \begin{itemize}
+        \item kinetic runaway codes exist (CODE, NORSE, LUKE, CQL3D, DREAM),
+              but \textbf{few works study the linear solver}
+        \item DREAM: direct LU by default
+        \item Rudi et al.\ (2024), Tang (REM): iterative solvers (GMRES + AMG),
+              but on \textbf{one radius} only
+        \item \textbf{this work}: iterative, parallel solver for the full problem
+              \begin{itemize}
+                  \item two grids ($f_\mathrm{hot}$, $f_\mathrm{re}$)
+                  \item many radii, with radial transport
+                  \item toroidal geometry
+                  \item inside DREAM
+              \end{itemize}
+        \item test cases from the database of L.~Votta et al.,
+              \emph{Runaway electron generation in ITER mitigated disruptions
+              with improved physics models}
+              \begin{itemize}
+                  \item same results as Victor's master thesis
+              \end{itemize}
+    \end{itemize}
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{How DREAM solves one time step}
+    Linearly implicit: $\;M(x^{n})\, x^{n+1} + S(x^{n}) = 0$
+    \vspace{1em}
+    \begin{enumerate}
+        \item \textbf{Rebuild coefficients}\\
+              collision frequencies, $E$, $T$, $n$ at time $t$
+              $\to$ advection and diffusion coefficients $A^m$, $D^{mn}$
+        \vspace{0.5em}
+        \item \textbf{Rebuild matrix}\\
+              finite-volume stencil and boundary conditions $\to$ $A = M$, $b = -S$
+              (fixed sparsity, new values)
+        \vspace{0.5em}
+        \item \textbf{Solve the linear system}\\
+              $A x = b$ with PETSc
+    \end{enumerate}
+    \vspace{1em}
+    \textbf{This work changes all three steps}: coefficients and matrix built in parallel
+    on the radii of each rank, and a new parallel solver for $A x = b$
+\end{frame}
+
+% ---------------------------------------------------------------------
+\begin{frame}{Project steps so far}
+    \begin{enumerate}
+        \item \textbf{One radius}\\
+              choose the best solver, then make it parallel and scalable
+        \vspace{0.8em}
+        \item \textbf{Many radii}\\
+              radial transport couples the radii $\to$ block solver over the radius (MIRadialBJ)
+        \vspace{0.8em}
+        \item \textbf{Whole DREAM solver}\\
+              build the coefficients and the matrix in parallel, not only the linear solve
+    \end{enumerate}
+\end{frame}

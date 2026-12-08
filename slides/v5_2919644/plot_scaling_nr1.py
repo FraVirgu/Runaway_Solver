@@ -38,6 +38,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ap = argparse.ArgumentParser()
 ap.add_argument('csv', nargs='?', default=os.path.join(HERE, 'scaling_nr1_L2.csv'))
 ap.add_argument('--ref', help='compare_solvers_nr1_L<LEVEL>.txt: speed-up over serial ILU + GMRES')
+ap.add_argument('--efficiency', action='store_true',
+                help='right panel: parallel efficiency = speed-up / n [%%] instead of the speed-up')
 args = ap.parse_args()
 CSV = os.path.abspath(args.csv)
 RES_MAX = 1e-4
@@ -127,6 +129,8 @@ for key, label, *_ in SOLVERS:
                     + f"{nfail[key][n]:>2d}x  " for n in N))
     print(f"{'   speed-up' + (' over serial ILU+GMRES' if tref else ' T(1)/T(n)'):46s}"
           + ''.join(f"{v:12.2f}   " for v in sp))
+    print(f"{'   efficiency = speed-up / n [%]':46s}"
+          + ''.join(f"{100 * v / n:12.1f}   " for v, n in zip(sp, N)))
 if tref:
     print('serial ILU + GMRES [ms]:', {s: round(t) for s, t in tref.items()})
 
@@ -139,8 +143,18 @@ for key, label, c, mk, ls in SOLVERS:
     med, lo, hi = band(key)
     ax1.fill_between(N, lo / div, hi / div, color=c, alpha=0.12, lw=0)
     ax1.plot(N, med / div, color=c, marker=mk, ls=ls, lw=2, ms=7, label=label)
-    ax2.plot(N, speedup(key, med), color=c, marker=mk, ls=ls, lw=2, ms=7, label=label)
-if tref:
+    y = speedup(key, med)
+    if args.efficiency:
+        y = 100 * y / np.array(N)
+    ax2.plot(N, y, color=c, marker=mk, ls=ls, lw=2, ms=7, label=label)
+if args.efficiency:
+    ax2.axhline(100.0, color='#8a8a85', lw=1, ls=':')
+    ax2.text(N[-1], 106, 'ideal', color='#6b6b66', fontsize=8, ha='right')
+    ref = 'T(serial ILU+GMRES)' if tref else 'T(1)'
+    ax2.set_ylabel(f'efficiency  {ref} / (n T(n))  [%]')
+    ax2.set_title('Parallel efficiency' + (' vs the best serial solver' if tref else '')
+                  + ' (median of snapshots)', fontsize=10)
+elif tref:
     ax2.axhline(1.0, color='#8a8a85', lw=1, ls=':')
     ax2.text(N[0], 1.06, 'serial ILU(0) + GMRES', color='#6b6b66', fontsize=8)
     ax2.set_ylabel('speed-up  T(serial ILU+GMRES) / T(n)')
@@ -158,13 +172,20 @@ for ax in (ax1, ax2):
     ax.grid(True, which='major', color='#e4e3df', lw=0.8)
 ax1.set_ylabel(f'time to solution, setup + solve [{unit}]')
 ax1.set_title(f'Time (median over the snapshots that converge, band = min-max)', fontsize=10)
-ticks = [0.125, 0.25, 0.5, 1, 2, 4, 8, 16, 32, 64]
+if args.efficiency:
+    ticks = [1, 2, 5, 10, 20, 50, 100, 200]
+    eff = [100 * speedup(k, band(k)[0]) / np.array(N) for k, *_ in SOLVERS]
+    lo_e = min(np.nanmin(e) for e in eff)
+    hi_e = max(np.nanmax(e) for e in eff)
+    ax2.set_ylim(lo_e * 0.7, max(100.0, hi_e) * 1.3)
+else:
+    ticks = [0.125, 0.25, 0.5, 1, 2, 4, 8, 16, 32, 64]
+    lo_sp = min(np.nanmin(speedup(k, band(k)[0])) for k, *_ in SOLVERS)
+    hi_sp = max(np.nanmax(speedup(k, band(k)[0])) for k, *_ in SOLVERS)
+    ax2.set_ylim(min(0.5, lo_sp) * 0.8, max(2.0, hi_sp if tref else N[-1]) * 1.25)
 ax2.set_yticks(ticks)
 ax2.set_yticklabels([f'{t:g}' for t in ticks])
 ax2.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
-lo_sp = min(np.nanmin(speedup(k, band(k)[0])) for k, *_ in SOLVERS)
-hi_sp = max(np.nanmax(speedup(k, band(k)[0])) for k, *_ in SOLVERS)
-ax2.set_ylim(min(0.5, lo_sp) * 0.8, max(2.0, hi_sp if tref else N[-1]) * 1.25)
 ax1.legend(fontsize=8, frameon=False, loc='best')
 fig.tight_layout()
 out = os.path.splitext(CSV)[0] + '.png'

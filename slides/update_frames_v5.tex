@@ -258,7 +258,7 @@
 \end{frame}
 
 % ---------------------------------------------------------------------
-\begin{frame}{Parallel, one radius: speed-up (L4)}
+\begin{frame}{Parallel, one radius: efficiency (L4)}
     \footnotesize
     $N_r = 1$, L4 ($2.43$\,M unknowns, 38\,000 rows per rank at 64 ranks), 1 exclusive node,
     8 snapshots (injection end: no reference solution), 2 repeats
@@ -267,9 +267,9 @@
     \end{center}
     \vspace{-0.6em}
     \begin{itemize}
-        \item speed-up here = per snapshot, time of \textbf{serial ILU(0) + GMRES} (one core, 2.6--7.2\,s) / time on $n$ ranks:
-              T(1) does not exist for the default smoother, which fails on 1--4 ranks
-        \item a run counts if it converges \textbf{and} its true residual is $\leq 10^{-4}$; no point where more than half of the snapshots fail
+        \item efficiency = $T_\mathrm{ref} / (n\,T(n))$, $T_\mathrm{ref}$ = \textbf{serial ILU(0) + GMRES} per snapshot
+              (the default smoother fails on 1--4 ranks: no $T(1)$); $\leq 10\%$ from 8 ranks on
+        \item a run counts if it converges \textbf{and} its true residual is $\leq 10^{-4}$
     \end{itemize}
 \end{frame}
 
@@ -308,6 +308,34 @@
 % =====================================================================
 % Many radii: Nr = 44, toroidal geometry + radial transport
 % =====================================================================
+\begin{frame}{44 radii, toroidal + radial transport: the solver (MIRadialBJ)}
+    \[
+        A =
+        \begin{pmatrix}
+            A_{11} & A_{12} &        &        \\
+            A_{21} & A_{22} & \ddots &        \\
+                   & \ddots & \ddots & A_{N_r-1,N_r} \\
+                   &        & A_{N_r,N_r-1} & A_{N_r N_r}
+        \end{pmatrix}
+        \qquad
+        \begin{array}{l}
+            A_{rr}\text{: one radius, momentum space } (p,\xi)\\[0.3em]
+            A_{r,r\pm1}\text{: radial transport}
+        \end{array}
+    \]
+    \begin{enumerate}
+        \item \textbf{Split the radii}: block Jacobi, BJ($r$), one block $A_{rr}$ per radius
+        \item \textbf{Solve each radius} with GMRES + AMG,
+              the same solver as in the one-radius case
+        \item \textbf{Couple the radii} with an outer FGMRES
+              (flexible: the inner GMRES changes the preconditioner at each iteration)
+    \end{enumerate}
+    \vspace{0.5em}
+    \textbf{Why the ILU smoother in AMG (Euclid ILU(1))}: in the CQ, plain AMG
+    breaks down on some snapshots
+\end{frame}
+
+% ---------------------------------------------------------------------
 \begin{frame}{44 radii, toroidal + radial transport: results (serial, L2)}
     \footnotesize
     $N_r = 44$, L2: $N = 6.69$\,M unknowns, $4.3\times10^{7}$ nonzeros; analytic toroidal geometry
@@ -479,32 +507,3 @@
     \end{itemize}
 \end{frame}
 
-% =====================================================================
-% Next step: distribute the grid
-% =====================================================================
-\begin{frame}{Next step: why the grid does not scale, and how to split it}
-    \footnotesize
-    \textbf{Where the 2.0\,GB go} ($\approx 1.2$\,kB per unknown, on every rank)
-    \begin{itemize}
-        \item grid arrays used by the operators ($V'$, bounce averages, \dots): only $\approx 23$ numbers ($\approx 180$\,B) per cell
-        \item most of the rest: \textbf{helper tables of the bounce averager}, one array of $n_\theta$ values per cell,
-              on each of the 4 grids, at every radius (toroidal geometry)
-        \item they are only needed to \textbf{build} the grid: after the first rebuild nothing reads them, and the grid is never rebuilt
-    \end{itemize}
-
-    \textbf{Plan}
-    \begin{itemize}
-        \item \textbf{A}: free the helper tables after the grid is built (lower memory for the run, same peak at setup)
-        \item \textbf{B}: build the grid only on the radii each rank owns (lower peak too).
-              The owned rows depend only on the matrix size, which is known before the grid is built
-    \end{itemize}
-
-    \textbf{What needs fixing for B} (these read the grid on all radii)
-    \begin{itemize}
-        \item initial integrals ($n_\mathrm{re} = \int f_\mathrm{re}$, $n_\mathrm{hot}$, $j_\mathrm{hot}$, $j_\mathrm{re}$):
-              sum the owned radii, then add up across ranks
-        \item $f_\mathrm{re}$ initialisation (isotropic / forward), output of $V'$, norm printout
-        \item trapping boundary: keep the trapped/passing flags on all radii (1 byte per cell)
-        \item advection, diffusion and boundary conditions: \textbf{already use only owned radii}
-    \end{itemize}
-\end{frame}

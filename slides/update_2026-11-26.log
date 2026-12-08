@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.24)  2 DEC 2026 11:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex 2026.11.24)  7 DEC 2026 09:59
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -690,24 +690,24 @@ File: l3backend-pdftex.def 2024-05-08 L3 backend support: PDF output (pdfTeX)
 (./update_2026-11-26.aux)
 \openout1 = `update_2026-11-26.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 7.
-LaTeX Font Info:    ... okay on input line 7.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 10.
+LaTeX Font Info:    ... okay on input line 10.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -765,54 +765,54 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 7.
+Package hyperref Info: Link coloring OFF on input line 10.
 
 (./update_2026-11-26.out) (./update_2026-11-26.out)
 \@outlinefile=\write5
 \openout5 = `update_2026-11-26.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 7.
+(Font)                  OT1/cmr/m/n --> OT1/cmss/m/n on input line 10.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 7.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 10.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 7.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 7.
+(Font)                  OT1/cmss/m/n --> OT1/cmr/m/n on input line 10.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 7.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 7.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 7.
+(Font)                  OT1/cmr/bx/n --> OT1/cmss/b/n on input line 10.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 7.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/m/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 7.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 7.
+(Font)                  OT1/cmss/bx/n --> OT1/cmss/m/n on input line 10.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 7.
+(Font)                  OT1/cmr/m/it --> OT1/cmss/m/it on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 7.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 7.
+(Font)                  OT1/cmr/bx/it --> OT1/cmss/m/it on input line 10.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 7.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 7.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/m/n on input line 10.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 7.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 10.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 7.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 7.
+(Font)                  OT1/cmss/b/n --> OT1/cmr/b/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 7.
+(Font)                  OT1/cmss/b/n --> OT1/cmss/b/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 7.
+(Font)                  OT1/cmss/m/n --> OT1/cmss/b/n on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 7.
+(Font)                  OT1/cmss/m/it --> OT1/cmss/b/it on input line 10.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 7.
+(Font)                  OT1/cmtt/m/n --> OT1/cmtt/b/n on input line 10.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary
 -English.dict
@@ -837,23 +837,23 @@ Dictionary: translator-numbers-dictionary, Language: English
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-theorem-dictiona
 ry-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
-) (./update_2026-11-26.nav) (./update_frames_v5.tex
-LaTeX Font Info:    Trying to load font information for U+msa on input line 61.
+) (./update_2026-11-26.nav)
+
+[1
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./intro_frames.tex
+LaTeX Font Info:    Trying to load font information for U+msa on input line 27.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 61.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 27.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-
-[1
-
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 
 [2
 
@@ -870,32 +870,18 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 [5
 
 ]
-<v5_2919644/scaling_nr1_L2.png, id=160, 794.97pt x 289.08pt>
-File: v5_2919644/scaling_nr1_L2.png Graphic file (type png)
-<use v5_2919644/scaling_nr1_L2.png>
-Package pdftex.def Info: v5_2919644/scaling_nr1_L2.png  used on input line 222.
-
-(pdftex.def)             Requested size: 378.42044pt x 137.60995pt.
-
 
 [6
 
- <./v5_2919644/scaling_nr1_L2.png>]
+]) (./update_frames_v5.tex
 
 [7
 
 ]
-<v5_2919957_L4/scaling_nr1_L4.png, id=215, 794.97pt x 289.08pt>
-File: v5_2919957_L4/scaling_nr1_L4.png Graphic file (type png)
-<use v5_2919957_L4/scaling_nr1_L4.png>
-Package pdftex.def Info: v5_2919957_L4/scaling_nr1_L4.png  used on input line 2
-74.
-(pdftex.def)             Requested size: 378.42044pt x 137.60995pt.
-
 
 [8
 
- <./v5_2919957_L4/scaling_nr1_L4.png>]
+]
 
 [9
 
@@ -908,51 +894,94 @@ Package pdftex.def Info: v5_2919957_L4/scaling_nr1_L4.png  used on input line 2
 [11
 
 ]
-<v5_2922788_nr44/scaling_nr44_L2.png, id=320, 794.97pt x 289.08pt>
-File: v5_2922788_nr44/scaling_nr44_L2.png Graphic file (type png)
-<use v5_2922788_nr44/scaling_nr44_L2.png>
-Package pdftex.def Info: v5_2922788_nr44/scaling_nr44_L2.png  used on input lin
-e 380.
-(pdftex.def)             Requested size: 366.47076pt x 133.26512pt.
+<v5_2919644/scaling_nr1_L2.png, id=315, 794.97pt x 289.08pt>
+File: v5_2919644/scaling_nr1_L2.png Graphic file (type png)
+<use v5_2919644/scaling_nr1_L2.png>
+Package pdftex.def Info: v5_2919644/scaling_nr1_L2.png  used on input line 222.
+
+(pdftex.def)             Requested size: 378.42044pt x 137.60995pt.
 
 
 [12
 
- <./v5_2922788_nr44/scaling_nr44_L2.png>]
+ <./v5_2919644/scaling_nr1_L2.png>]
 
 [13
 
 ]
-<v5_2950370_nodes/scaling_nodes_nr44_L2.png, id=374, 794.97pt x 289.08pt>
-File: v5_2950370_nodes/scaling_nodes_nr44_L2.png Graphic file (type png)
-<use v5_2950370_nodes/scaling_nodes_nr44_L2.png>
-Package pdftex.def Info: v5_2950370_nodes/scaling_nodes_nr44_L2.png  used on in
-put line 429.
-(pdftex.def)             Requested size: 366.47076pt x 133.26512pt.
+<v5_2919957_L4/scaling_nr1_L4.png, id=371, 794.97pt x 289.08pt>
+File: v5_2919957_L4/scaling_nr1_L4.png Graphic file (type png)
+<use v5_2919957_L4/scaling_nr1_L4.png>
+Package pdftex.def Info: v5_2919957_L4/scaling_nr1_L4.png  used on input line 2
+74.
+(pdftex.def)             Requested size: 378.42044pt x 137.60995pt.
 
 
 [14
 
- <./v5_2950370_nodes/scaling_nodes_nr44_L2.png>]
+ <./v5_2919957_L4/scaling_nr1_L4.png>]
 
 [15
 
 ]
-<v5_2900942_memory/CQ_t10ms_nr44.png, id=426, 985.40144pt x 330.2739pt>
-File: v5_2900942_memory/CQ_t10ms_nr44.png Graphic file (type png)
-<use v5_2900942_memory/CQ_t10ms_nr44.png>
-Package pdftex.def Info: v5_2900942_memory/CQ_t10ms_nr44.png  used on input lin
-e 480.
-(pdftex.def)             Requested size: 350.5399pt x 117.48743pt.
+Overfull \hbox (2.90462pt too wide) detected at line 336
+\OT1/cmss/m/it/10.95 A \OT1/cmss/m/n/10.95 = []  []
+ []
+
 
 
 [16
 
- <./v5_2900942_memory/CQ_t10ms_nr44.png>]
+]
 
 [17
 
-])
+]
+
+[18
+
+]
+<v5_2922788_nr44/scaling_nr44_L2.png, id=501, 794.97pt x 289.08pt>
+File: v5_2922788_nr44/scaling_nr44_L2.png Graphic file (type png)
+<use v5_2922788_nr44/scaling_nr44_L2.png>
+Package pdftex.def Info: v5_2922788_nr44/scaling_nr44_L2.png  used on input lin
+e 408.
+(pdftex.def)             Requested size: 366.47076pt x 133.26512pt.
+
+
+[19
+
+ <./v5_2922788_nr44/scaling_nr44_L2.png>]
+
+[20
+
+]
+<v5_2950370_nodes/scaling_nodes_nr44_L2.png, id=554, 794.97pt x 289.08pt>
+File: v5_2950370_nodes/scaling_nodes_nr44_L2.png Graphic file (type png)
+<use v5_2950370_nodes/scaling_nodes_nr44_L2.png>
+Package pdftex.def Info: v5_2950370_nodes/scaling_nodes_nr44_L2.png  used on in
+put line 457.
+(pdftex.def)             Requested size: 366.47076pt x 133.26512pt.
+
+
+[21
+
+ <./v5_2950370_nodes/scaling_nodes_nr44_L2.png>]
+
+[22
+
+]
+<v5_2900942_memory/CQ_t10ms_nr44.png, id=606, 985.40144pt x 330.2739pt>
+File: v5_2900942_memory/CQ_t10ms_nr44.png Graphic file (type png)
+<use v5_2900942_memory/CQ_t10ms_nr44.png>
+Package pdftex.def Info: v5_2900942_memory/CQ_t10ms_nr44.png  used on input lin
+e 508.
+(pdftex.def)             Requested size: 350.5399pt x 117.48743pt.
+
+
+[23
+
+ <./v5_2900942_memory/CQ_t10ms_nr44.png>])
 \tf@nav=\write6
 \openout6 = `update_2026-11-26.nav'.
 
@@ -971,40 +1000,41 @@ Package rerunfilecheck Info: File `update_2026-11-26.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 21339 strings out of 475544
- 407872 string characters out of 5777740
+ 21458 strings out of 475544
+ 410365 string characters out of 5777740
  1955905 words of memory out of 5000000
- 43511 multiletter control sequences out of 15000+600000
- 570813 words of font info for 84 fonts, out of 8000000 for 9000
+ 43615 multiletter control sequences out of 15000+600000
+ 572711 words of font info for 91 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  101i,14n,107p,413b,561s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb>
-</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/
-share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/t
-exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/
-texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-di
-st/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts
-/type1/public/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1
-/public/amsfonts/cm/cmss12.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
-c/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
-nts/cm/cmss9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
-cmssbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss
-i10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi8.pf
-b></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi9.pfb></us
-r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/shar
-e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
-ublic/amsfonts/cm/cmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
-amsfonts/cm/cmtt8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfont
-s/cm/cmtt9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbo
-ls/msam10.pfb>
-Output written on update_2026-11-26.pdf (17 pages, 1023824 bytes).
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texli
+ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmss10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmss12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmss9
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb
+></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi10.pfb></us
+r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi8.pfb></usr/shar
+e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi9.pfb></usr/share/texl
+ive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/te
+xmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts
+/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/
+amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmtt12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/
+cmtt8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt9.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pf
+b>
+Output written on update_2026-11-26.pdf (23 pages, 1047999 bytes).
 PDF statistics:
- 587 PDF objects out of 1000 (max. 8388607)
- 499 compressed objects within 5 object streams
- 35 named destinations out of 1000 (max. 500000)
+ 749 PDF objects out of 1000 (max. 8388607)
+ 651 compressed objects within 7 object streams
+ 47 named destinations out of 1000 (max. 500000)
  68 words of extra memory for PDF output out of 10000 (max. 10000000)
 
